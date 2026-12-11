@@ -1366,13 +1366,13 @@
           "isCoordinator": true
         },
         {
-          "name": "Bau Bildung Sachsen",
-          "legalName": "BFW Berufsförderungswerk Bau Sachsen e.V.",
+          "name": "Bau Bildung e.V.",
+          "legalName": "Bau Bildung e.V.",
           "location": "Leipzig, Germany",
-          "logoSrc": "/partner-BBSN-logo.png",
-          "logoAlt": "Bau Bildung Sachsen logo",
+          "logoSrc": "/partner-BB-logo.png",
+          "logoAlt": "Bau Bildung e.V. logo",
           "role": "Vocational Training & Green Building",
-          "description": "A vocational education centre responsible for practical training in the main construction trades across Saxony. With a strong focus on sustainable refurbishment and green building, Bau Bildung Sachsen supports the development of training modules and contributes its hands-on expertise in digital learning media to ensure curricula are grounded in real workshop practice.",
+          "description": "A vocational education centre responsible for practical training in the main construction trades across Saxony. With a strong focus on sustainable refurbishment and green building, Bau Bildung e.V. supports the development of training modules and contributes its hands-on expertise in digital learning media to ensure curricula are grounded in real workshop practice.",
           "websiteHref": "https://www.baubildung.de",
           "websiteLabel": "baubildung.de",
           "badges": [
