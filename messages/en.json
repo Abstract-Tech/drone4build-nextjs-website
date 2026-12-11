@@ -12,6 +12,7 @@
     "partners": "Partners",
     "results": "Results",
     "projectPage": "Project",
+    "news": "News",
     "contactUs": "Contact Us",
     "followLinkedin": "Follow us on LinkedIn",
     "languageNames": {
@@ -97,6 +98,79 @@
     "title": "Latest on our LinkedIn",
     "description": "Follow <link>Drone4Build on LinkedIn</link> for updates, highlights and project news.",
     "loading": "Loading LinkedIn updates…"
+  },
+  "newsPage": {
+    "hero": {
+      "eyebrow": "News & Updates",
+      "title": "What's New at Drone4Build",
+      "description": "Follow the project as it happens: our newsletters, consortium milestones, and the latest updates from our LinkedIn community."
+    },
+    "newsletter": {
+      "title": "Project Newsletter",
+      "description": "Each issue brings together what the consortium has achieved, the people behind it, and what comes next. Read online or download the PDF.",
+      "firstIssue": {
+        "badge": "New",
+        "date": "October 2026",
+        "title": "From Day One to a Complete Skills Ecosystem",
+        "description": "Our first newsletter looks back on eight busy months. Since the kick-off in Berlin, the consortium has mapped the drone skills landscape in construction, heard from 126 industry stakeholders in five countries, built a competency framework from scratch and started developing the full training programme. Here's how we got here and where we're headed next.",
+        "coverAlt": "Cover of the first Drone4Build newsletter, October 2026",
+        "downloadLabel": "Download newsletter",
+        "highlights": {
+          "kickoff": {
+            "lead": "Kick-off in Berlin",
+            "rest": " and the launch of the skills research"
+          },
+          "wp2": {
+            "lead": "WP2 results:",
+            "rest": " roadmap, stakeholder workshops and competency framework"
+          },
+          "madrid": {
+            "lead": "Madrid meeting",
+            "rest": ", where strategy became a plan"
+          },
+          "wp3": {
+            "lead": "WP3 is live:",
+            "rest": " 4 courses, 8 modules and an Open edX learning platform"
+          }
+        }
+      },
+      "comingSoon": {
+        "title": "More Coming Soon",
+        "description": "The next issue is already taking shape. Expect the results of our national validation roundtables, the launch of the Drone4Build Open Learning Platform, and a first look at the pilot training and train-the-trainer programme planned for 2027.",
+        "signupLabel": "Sign up for updates",
+        "followLabel": "Follow on LinkedIn",
+        "issueLabel": "Issue #2",
+        "previewLabel": "In the making",
+        "highlights": {
+          "validation": {
+            "lead": "Validation roundtables",
+            "rest": " with experts in five countries"
+          },
+          "platform": {
+            "lead": "Learning platform",
+            "rest": " launch and multilingual courses"
+          },
+          "pilot": {
+            "lead": "Pilot training",
+            "rest": " and train-the-trainer in 2027"
+          },
+          "events": {
+            "lead": "Events",
+            "rest": " and voices from the consortium"
+          }
+        }
+      },
+      "issues": {
+        "first": {
+          "code": "#1",
+          "label": "October 2026"
+        },
+        "second": {
+          "code": "#2",
+          "label": "Coming soon"
+        }
+      }
+    }
   },
   "partnersSection": {
     "title": "Project Partners",

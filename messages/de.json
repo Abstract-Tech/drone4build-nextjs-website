@@ -12,6 +12,7 @@
     "partners": "Partner",
     "results": "Ergebnisse",
     "projectPage": "Projekt",
+    "news": "News",
     "contactUs": "Kontaktieren Sie uns",
     "followLinkedin": "Folgen Sie uns auf LinkedIn",
     "languageNames": {
@@ -97,6 +98,79 @@
     "title": "Neuigkeiten auf unserem LinkedIn",
     "description": "Folgen Sie <link>Drone4Build auf LinkedIn</link> für Updates, Highlights und Projektneuigkeiten.",
     "loading": "LinkedIn-Updates werden geladen…"
+  },
+  "newsPage": {
+    "hero": {
+      "eyebrow": "News & Updates",
+      "title": "Neuigkeiten bei Drone4Build",
+      "description": "Verfolgen Sie das Projekt in Echtzeit: unsere Newsletter, Meilensteine des Konsortiums und die neuesten Updates aus unserer LinkedIn-Community."
+    },
+    "newsletter": {
+      "title": "Projekt-Newsletter",
+      "description": "Jede Ausgabe bündelt die Erfolge des Konsortiums, die Menschen dahinter und die nächsten Schritte. Lesen Sie online oder laden Sie das PDF herunter.",
+      "firstIssue": {
+        "badge": "Neu",
+        "date": "Oktober 2026",
+        "title": "Vom ersten Tag zu einem vollständigen Kompetenzökosystem",
+        "description": "Unser erster Newsletter blickt auf acht intensive Monate zurück. Seit dem Kick-off in Berlin hat das Konsortium die Drohnenkompetenzen im Bauwesen erfasst, 126 Interessenvertreter aus fünf Ländern befragt, einen Kompetenzrahmen entwickelt und mit dem vollständigen Ausbildungsprogramm begonnen.",
+        "coverAlt": "Titelbild des ersten Drone4Build-Newsletters, Oktober 2026",
+        "downloadLabel": "Newsletter herunterladen",
+        "highlights": {
+          "kickoff": {
+            "lead": "Kick-off in Berlin",
+            "rest": " und Start der Kompetenzforschung"
+          },
+          "wp2": {
+            "lead": "WP2-Ergebnisse:",
+            "rest": " Roadmap, Stakeholder-Workshops und Kompetenzrahmen"
+          },
+          "madrid": {
+            "lead": "Treffen in Madrid",
+            "rest": ", bei dem aus Strategie ein Plan wurde"
+          },
+          "wp3": {
+            "lead": "WP3 läuft:",
+            "rest": " 4 Kurse, 8 Module und eine Open-edX-Lernplattform"
+          }
+        }
+      },
+      "comingSoon": {
+        "title": "Weitere Neuigkeiten folgen",
+        "description": "Die nächste Ausgabe nimmt bereits Gestalt an. Freuen Sie sich auf die Ergebnisse unserer nationalen Validierungsrunden, den Start der Drone4Build Open Learning Platform und einen ersten Einblick in die für 2027 geplanten Pilotkurse und Train-the-Trainer-Programme.",
+        "signupLabel": "Für Updates anmelden",
+        "followLabel": "Auf LinkedIn folgen",
+        "issueLabel": "Ausgabe #2",
+        "previewLabel": "In Vorbereitung",
+        "highlights": {
+          "validation": {
+            "lead": "Validierungsrunden",
+            "rest": " mit Expertinnen und Experten aus fünf Ländern"
+          },
+          "platform": {
+            "lead": "Lernplattform",
+            "rest": " und mehrsprachige Kurse starten"
+          },
+          "pilot": {
+            "lead": "Pilotkurse",
+            "rest": " und Train-the-Trainer-Programm 2027"
+          },
+          "events": {
+            "lead": "Veranstaltungen",
+            "rest": " und Stimmen aus dem Konsortium"
+          }
+        }
+      },
+      "issues": {
+        "first": {
+          "code": "#1",
+          "label": "Oktober 2026"
+        },
+        "second": {
+          "code": "#2",
+          "label": "Demnächst"
+        }
+      }
+    }
   },
   "partnersSection": {
     "title": "Projektpartner",

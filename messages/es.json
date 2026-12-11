@@ -12,6 +12,7 @@
     "partners": "Socios",
     "results": "Resultados",
     "projectPage": "Proyecto",
+    "news": "Noticias",
     "contactUs": "Contáctenos",
     "followLinkedin": "Síguenos en LinkedIn",
     "languageNames": {
@@ -97,6 +98,79 @@
     "title": "Lo último en nuestro LinkedIn",
     "description": "Siga <link>Drone4Build en LinkedIn</link> para actualizaciones, aspectos destacados y noticias del proyecto.",
     "loading": "Cargando actualizaciones de LinkedIn…"
+  },
+  "newsPage": {
+    "hero": {
+      "eyebrow": "Noticias y novedades",
+      "title": "Novedades de Drone4Build",
+      "description": "Sigue el proyecto mientras avanza: nuestros boletines, los hitos del consorcio y las últimas novedades de nuestra comunidad de LinkedIn."
+    },
+    "newsletter": {
+      "title": "Boletín del proyecto",
+      "description": "Cada edición reúne los logros del consorcio, las personas que están detrás y lo que viene después. Léelo en línea o descarga el PDF.",
+      "firstIssue": {
+        "badge": "Nuevo",
+        "date": "Octubre de 2026",
+        "title": "Del primer día a un ecosistema completo de competencias",
+        "description": "Nuestro primer boletín repasa ocho meses intensos. Desde el inicio en Berlín, el consorcio ha trazado el panorama de competencias sobre drones en la construcción, ha escuchado a 126 representantes del sector en cinco países, ha creado un marco de competencias y ha comenzado a desarrollar el programa de formación completo.",
+        "coverAlt": "Portada del primer boletín de Drone4Build, octubre de 2026",
+        "downloadLabel": "Descargar boletín",
+        "highlights": {
+          "kickoff": {
+            "lead": "Inicio en Berlín",
+            "rest": " y lanzamiento de la investigación sobre competencias"
+          },
+          "wp2": {
+            "lead": "Resultados del WP2:",
+            "rest": " hoja de ruta, talleres y marco de competencias"
+          },
+          "madrid": {
+            "lead": "Reunión de Madrid",
+            "rest": ", donde la estrategia se convirtió en un plan"
+          },
+          "wp3": {
+            "lead": "El WP3 está en marcha:",
+            "rest": " 4 cursos, 8 módulos y una plataforma Open edX"
+          }
+        }
+      },
+      "comingSoon": {
+        "title": "Próximamente habrá más novedades",
+        "description": "La próxima edición ya está tomando forma. Incluirá los resultados de nuestras mesas nacionales de validación, el lanzamiento de la Plataforma de Aprendizaje Abierto de Drone4Build y un primer vistazo a la formación piloto y al programa de formadores previsto para 2027.",
+        "signupLabel": "Inscríbete para recibir novedades",
+        "followLabel": "Síguenos en LinkedIn",
+        "issueLabel": "Edición #2",
+        "previewLabel": "En preparación",
+        "highlights": {
+          "validation": {
+            "lead": "Mesas de validación",
+            "rest": " con expertos de cinco países"
+          },
+          "platform": {
+            "lead": "Plataforma de aprendizaje",
+            "rest": " y cursos multilingües"
+          },
+          "pilot": {
+            "lead": "Formación piloto",
+            "rest": " y formadores en 2027"
+          },
+          "events": {
+            "lead": "Eventos",
+            "rest": " y voces del consorcio"
+          }
+        }
+      },
+      "issues": {
+        "first": {
+          "code": "#1",
+          "label": "Octubre de 2026"
+        },
+        "second": {
+          "code": "#2",
+          "label": "Próximamente"
+        }
+      }
+    }
   },
   "partnersSection": {
     "title": "Socios del proyecto",
