@@ -104,7 +104,7 @@
   },
   "inspire": {
     "title": "Inspire Future-Ready Renovation",
-    "paragraph1": "Drone4Build is an innovative Erasmus+ Cooperation Partnership bridging traditional craftsmanship with digital transformation across Europe's construction sector. Seven partners from five EU countries have united to develop groundbreaking training programmes and an open learning platform for using drones in renovation and retrofitting projects.",
+    "paragraph1": "Drone4Build is an innovative Erasmus+ Cooperation Partnership bridging traditional craftsmanship with digital transformation across Europe's construction sector. Five European countries have united to develop groundbreaking training programmes and an open learning platform for using drones in renovation and retrofitting projects.",
     "paragraph2": "By aligning with Industry 5.0 and the EU Green Deal, Drone4Build empowers construction professionals with advanced digital skills whilst making renovation safer, faster, and more energy-efficient. Our comprehensive approach combines hands-on training, strategic frameworks, and community building to transform how Europe builds and renovates."
   },
   "about": {
@@ -116,7 +116,7 @@
       },
       "strategic": {
         "title": "Strategic Foundation",
-        "description": "Building a European Drone Competence Framework aligned with DigComp 2.2 to standardise drone skills across the construction industry."
+        "description": "Building a European Drone Competence Framework aligned with DigComp 3.0 to standardise drone skills across the construction industry."
       },
       "openPlatform": {
         "title": "Open Platform",
@@ -135,7 +135,7 @@
     "cards": {
       "upskill": {
         "title": "Upskill the Workforce",
-        "description": "Provide EQF level 4–5 construction workers with essential digital skills to confidently adopt drones and emerging technologies in their daily work."
+        "description": "Provide EQF level 3–5 construction workers with essential digital skills to confidently adopt drones and emerging technologies in their daily work."
       },
       "modernise": {
         "title": "Modernise Training",
@@ -221,7 +221,7 @@
     "intro": "Drone4Build delivers cutting-edge features designed to revolutionise construction across Europe. Our solutions provide modern tools and actionable intelligence for a more efficient, compliant, and future-ready built environment.",
     "outcomes": {
       "title": "Transformative Outcomes",
-      "description": "By December 2027, Drone4Build will deliver tangible results for Europe's construction sector, including ready-to-use curricula, an open learning platform, and competence frameworks that reshape how professionals approach renovation and retrofitting."
+      "description": "By November 2027, Drone4Build will deliver tangible results for Europe's construction sector, including ready-to-use curricula, an open learning platform, and competence frameworks that reshape how professionals approach renovation and retrofitting."
     },
     "keyOutputs": {
       "title": "Key Outputs",
@@ -249,7 +249,7 @@
         "description": "Construction workers gaining cutting-edge drone skills through pilot courses."
       },
       "countries": {
-        "title": "EU Countries",
+        "title": "Partner Countries",
         "description": "Partner nations collaborating to transform construction education."
       },
       "years": {
@@ -1178,7 +1178,7 @@
         },
         {
           "label": "Duration",
-          "value": "September 2025 - December 2027 (28 months)"
+          "value": "December 2025 - November 2027 (24 months)"
         },
         {
           "label": "Coordinator",
@@ -1216,7 +1216,7 @@
           "label": "WP3",
           "title": "Training Programme Development",
           "lead": "FLC",
-          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 4-5 construction professionals."
+          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 3-5 construction professionals."
         },
         {
           "label": "WP4",
@@ -1636,7 +1636,12 @@
       "events": [
         {
           "date": "September 2025",
-          "label": "Project start and consortium formation",
+          "label": "Informal meetup and get-to-know each other call before the Project start",
+          "completed": true
+        },
+        {
+          "date": "December 2025",
+          "label": "Project and work package 1 & 2 start",
           "completed": true
         },
         {
@@ -1666,18 +1671,20 @@
         },
         {
           "date": "October 2026",
-          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries"
+          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries",
+          "completed": true
         },
         {
           "date": "December 2026",
-          "label": "Final module refinements, translations, and deployment on the training platform"
+          "label": "Final module refinements, translations, and deployment on the training platform",
+          "completed": true
         },
         {
-          "date": "2027",
-          "label": "Pilot delivery, train-the-trainer rollout, and dissemination phase"
+          "date": "February 2027",
+          "label": "Train-the-Trainer workshop and TPM 3 in Athens"
         },
         {
-          "date": "December 2027",
+          "date": "November 2027",
           "label": "Project completion"
         }
       ]

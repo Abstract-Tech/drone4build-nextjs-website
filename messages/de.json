@@ -104,7 +104,7 @@
   },
   "inspire": {
     "title": "Zukunftsorientierte Sanierung inspirieren",
-    "paragraph1": "Drone4Build ist eine innovative Erasmus+-Kooperationspartnerschaft, die traditionelles Handwerk mit digitaler Transformation im europäischen Bausektor verbindet. Sieben Partner aus fünf EU-Ländern haben sich zusammengeschlossen, um bahnbrechende Schulungsprogramme und eine offene Lernplattform für den Einsatz von Drohnen bei Sanierungs- und Nachrüstungsprojekten zu entwickeln.",
+    "paragraph1": "Drone4Build ist eine innovative Erasmus+-Kooperationspartnerschaft, die traditionelles Handwerk mit digitaler Transformation im europäischen Bausektor verbindet. Fünf europäische Länder haben sich zusammengeschlossen, um bahnbrechende Schulungsprogramme und eine offene Lernplattform für den Einsatz von Drohnen bei Sanierungs- und Nachrüstungsprojekten zu entwickeln.",
     "paragraph2": "Durch die Ausrichtung an Industrie 5.0 und dem europäischen Grünen Deal befähigt Drone4Build Baufachleute mit fortgeschrittenen digitalen Kompetenzen und macht Sanierungen gleichzeitig sicherer, schneller und energieeffizienter. Unser umfassender Ansatz kombiniert praxisnahe Schulungen, strategische Rahmenbedingungen und Netzwerkbildung, um die Art und Weise zu verändern, wie Europa baut und saniert."
   },
   "about": {
@@ -116,7 +116,7 @@
       },
       "strategic": {
         "title": "Strategische Grundlage",
-        "description": "Aufbau eines Europäischen Drohnenkompetenzrahmens in Übereinstimmung mit DigComp 2.2 zur Standardisierung von Drohnenfähigkeiten in der gesamten Baubranche."
+        "description": "Aufbau eines Europäischen Drohnenkompetenzrahmens in Übereinstimmung mit DigComp 3.0 zur Standardisierung von Drohnenfähigkeiten in der gesamten Baubranche."
       },
       "openPlatform": {
         "title": "Offene Plattform",
@@ -221,7 +221,7 @@
     "intro": "Drone4Build liefert hochmoderne Lösungen, die das Bauwesen in ganz Europa revolutionieren sollen. Unsere Lösungen bieten moderne Werkzeuge und handlungsrelevante Erkenntnisse für eine effizientere, konforme und zukunftsfähige Bauumgebung.",
     "outcomes": {
       "title": "Transformative Ergebnisse",
-      "description": "Bis Dezember 2027 wird Drone4Build greifbare Ergebnisse für Europas Bausektor liefern, darunter einsatzbereite Lehrpläne, eine offene Lernplattform und Kompetenzrahmen, die die Herangehensweise von Fachleuten an Sanierung und Nachrüstung neu gestalten."
+      "description": "Bis November 2027 wird Drone4Build greifbare Ergebnisse für Europas Bausektor liefern, darunter einsatzbereite Lehrpläne, eine offene Lernplattform und Kompetenzrahmen, die die Herangehensweise von Fachleuten an Sanierung und Nachrüstung neu gestalten."
     },
     "keyOutputs": {
       "title": "Wichtige Ergebnisse",
@@ -249,7 +249,7 @@
         "description": "Bauarbeiter, die durch Pilotkurse modernste Drohnenfähigkeiten erwerben."
       },
       "countries": {
-        "title": "EU-Länder",
+        "title": "Partnerländer",
         "description": "Partnerländer, die zusammenarbeiten, um die Bauausbildung zu transformieren."
       },
       "years": {
@@ -1178,7 +1178,7 @@
         },
         {
           "label": "Duration",
-          "value": "September 2025 - December 2027 (28 months)"
+          "value": "December 2025 - November 2027 (24 months)"
         },
         {
           "label": "Coordinator",
@@ -1216,7 +1216,7 @@
           "label": "WP3",
           "title": "Training Programme Development",
           "lead": "FLC",
-          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 4-5 construction professionals."
+          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 3-5 construction professionals."
         },
         {
           "label": "WP4",
@@ -1636,7 +1636,12 @@
       "events": [
         {
           "date": "September 2025",
-          "label": "Project start and consortium formation",
+          "label": "Informal meetup and get-to-know each other call before the Project start",
+          "completed": true
+        },
+        {
+          "date": "December 2025",
+          "label": "Project and work package 1 & 2 start",
           "completed": true
         },
         {
@@ -1666,18 +1671,20 @@
         },
         {
           "date": "October 2026",
-          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries"
+          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries",
+          "completed": true
         },
         {
           "date": "December 2026",
-          "label": "Final module refinements, translations, and deployment on the training platform"
+          "label": "Final module refinements, translations, and deployment on the training platform",
+          "completed": true
         },
         {
-          "date": "2027",
-          "label": "Pilot delivery, train-the-trainer rollout, and dissemination phase"
+          "date": "February 2027",
+          "label": "Train-the-Trainer workshop and TPM 3 in Athens"
         },
         {
-          "date": "December 2027",
+          "date": "November 2027",
           "label": "Project completion"
         }
       ]

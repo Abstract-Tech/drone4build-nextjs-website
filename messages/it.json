@@ -104,7 +104,7 @@
   },
   "inspire": {
     "title": "Ispirare ristrutturazioni pronte per il futuro",
-    "paragraph1": "Drone4Build è un'innovativa Partnership di Cooperazione Erasmus+ che collega l'artigianato tradizionale con la trasformazione digitale nel settore delle costruzioni europeo. Sette partner provenienti da cinque paesi dell'UE si sono uniti per sviluppare programmi di formazione rivoluzionari e una piattaforma di apprendimento aperta per l'utilizzo dei droni nei progetti di ristrutturazione e riqualificazione.",
+    "paragraph1": "Drone4Build è un'innovativa Partnership di Cooperazione Erasmus+ che collega l'artigianato tradizionale con la trasformazione digitale nel settore delle costruzioni europeo. Cinque paesi europei si sono uniti per sviluppare programmi di formazione rivoluzionari e una piattaforma di apprendimento aperta per l'utilizzo dei droni nei progetti di ristrutturazione e riqualificazione.",
     "paragraph2": "Allineandosi all'Industria 5.0 e al Green Deal europeo, Drone4Build conferisce ai professionisti dell'edilizia competenze digitali avanzate, rendendo al contempo le ristrutturazioni più sicure, rapide ed efficienti dal punto di vista energetico. Il nostro approccio globale combina formazione pratica, quadri strategici e costruzione di comunità per trasformare il modo in cui l'Europa costruisce e ristruttura."
   },
   "about": {
@@ -116,7 +116,7 @@
       },
       "strategic": {
         "title": "Fondamento strategico",
-        "description": "Costruzione di un Quadro Europeo delle Competenze sui Droni allineato a DigComp 2.2 per standardizzare le competenze sui droni nel settore delle costruzioni."
+        "description": "Costruzione di un Quadro Europeo delle Competenze sui Droni allineato a DigComp 3.0 per standardizzare le competenze sui droni nel settore delle costruzioni."
       },
       "openPlatform": {
         "title": "Piattaforma aperta",
@@ -135,7 +135,7 @@
     "cards": {
       "upskill": {
         "title": "Aggiornamento delle competenze della forza lavoro",
-        "description": "Fornire ai lavoratori edili di livello EQF 4–5 competenze digitali essenziali per adottare con sicurezza droni e tecnologie emergenti nel loro lavoro quotidiano."
+        "description": "Fornire ai lavoratori edili di livello EQF 3–5 competenze digitali essenziali per adottare con sicurezza droni e tecnologie emergenti nel loro lavoro quotidiano."
       },
       "modernise": {
         "title": "Modernizzare la formazione",
@@ -221,7 +221,7 @@
     "intro": "Drone4Build offre funzionalità all'avanguardia progettate per rivoluzionare l'edilizia in tutta Europa. Le nostre soluzioni forniscono strumenti moderni e intelligenza operativa per un ambiente costruito più efficiente, conforme e pronto per il futuro.",
     "outcomes": {
       "title": "Risultati trasformativi",
-      "description": "Entro dicembre 2027, Drone4Build fornirà risultati tangibili per il settore edilizio europeo, tra cui curricula pronti all'uso, una piattaforma di apprendimento aperta e quadri di competenze che ridefiniranno il modo in cui i professionisti affrontano la ristrutturazione e la riqualificazione."
+      "description": "Entro novembre 2027, Drone4Build fornirà risultati tangibili per il settore edilizio europeo, tra cui curricula pronti all'uso, una piattaforma di apprendimento aperta e quadri di competenze che ridefiniranno il modo in cui i professionisti affrontano la ristrutturazione e la riqualificazione."
     },
     "keyOutputs": {
       "title": "Risultati chiave",
@@ -249,7 +249,7 @@
         "description": "Lavoratori edili che acquisiscono competenze avanzate sui droni attraverso corsi pilota."
       },
       "countries": {
-        "title": "Paesi dell'UE",
+        "title": "Paesi partner",
         "description": "Nazioni partner che collaborano per trasformare l'istruzione edilizia."
       },
       "years": {
@@ -1178,7 +1178,7 @@
         },
         {
           "label": "Duration",
-          "value": "September 2025 - December 2027 (28 months)"
+          "value": "December 2025 - November 2027 (24 months)"
         },
         {
           "label": "Coordinator",
@@ -1216,7 +1216,7 @@
           "label": "WP3",
           "title": "Training Programme Development",
           "lead": "FLC",
-          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 4-5 construction professionals."
+          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 3-5 construction professionals."
         },
         {
           "label": "WP4",
@@ -1636,7 +1636,12 @@
       "events": [
         {
           "date": "September 2025",
-          "label": "Project start and consortium formation",
+          "label": "Informal meetup and get-to-know each other call before the Project start",
+          "completed": true
+        },
+        {
+          "date": "December 2025",
+          "label": "Project and work package 1 & 2 start",
           "completed": true
         },
         {
@@ -1666,18 +1671,20 @@
         },
         {
           "date": "October 2026",
-          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries"
+          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries",
+          "completed": true
         },
         {
           "date": "December 2026",
-          "label": "Final module refinements, translations, and deployment on the training platform"
+          "label": "Final module refinements, translations, and deployment on the training platform",
+          "completed": true
         },
         {
-          "date": "2027",
-          "label": "Pilot delivery, train-the-trainer rollout, and dissemination phase"
+          "date": "February 2027",
+          "label": "Train-the-Trainer workshop and TPM 3 in Athens"
         },
         {
-          "date": "December 2027",
+          "date": "November 2027",
           "label": "Project completion"
         }
       ]

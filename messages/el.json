@@ -104,7 +104,7 @@
   },
   "inspire": {
     "title": "Εμπνεύστε ανακαινίσεις έτοιμες για το μέλλον",
-    "paragraph1": "Το Drone4Build είναι μια καινοτόμος Σύμπραξη Συνεργασίας Erasmus+ που γεφυρώνει την παραδοσιακή τεχνογνωσία με τον ψηφιακό μετασχηματισμό στον κατασκευαστικό τομέα της Ευρώπης. Επτά εταίροι από πέντε χώρες της ΕΕ ενώθηκαν για να αναπτύξουν πρωτοποριακά εκπαιδευτικά προγράμματα και μια ανοικτή πλατφόρμα μάθησης για τη χρήση drones σε έργα ανακαίνισης και ενεργειακής αναβάθμισης.",
+    "paragraph1": "Το Drone4Build είναι μια καινοτόμος Σύμπραξη Συνεργασίας Erasmus+ που γεφυρώνει την παραδοσιακή τεχνογνωσία με τον ψηφιακό μετασχηματισμό στον κατασκευαστικό τομέα της Ευρώπης. Πέντε ευρωπαϊκές χώρες ενώθηκαν για να αναπτύξουν πρωτοποριακά εκπαιδευτικά προγράμματα και μια ανοικτή πλατφόρμα μάθησης για τη χρήση drones σε έργα ανακαίνισης και ενεργειακής αναβάθμισης.",
     "paragraph2": "Ευθυγραμμιζόμενο με τη Βιομηχανία 5.0 και την Ευρωπαϊκή Πράσινη Συμφωνία, το Drone4Build ενδυναμώνει τους επαγγελματίες του κατασκευαστικού τομέα με προηγμένες ψηφιακές δεξιότητες, καθιστώντας παράλληλα τις ανακαινίσεις ασφαλέστερες, ταχύτερες και ενεργειακά αποδοτικότερες. Η ολοκληρωμένη προσέγγισή μας συνδυάζει πρακτική εκπαίδευση, στρατηγικά πλαίσια και δημιουργία κοινότητας για να μετασχηματίσει τον τρόπο που η Ευρώπη κατασκευάζει και ανακαινίζει."
   },
   "about": {
@@ -116,7 +116,7 @@
       },
       "strategic": {
         "title": "Στρατηγικό θεμέλιο",
-        "description": "Δημιουργία ενός Ευρωπαϊκού Πλαισίου Ικανοτήτων Drones ευθυγραμμισμένου με το DigComp 2.2 για την τυποποίηση των δεξιοτήτων drones στον κατασκευαστικό κλάδο."
+        "description": "Δημιουργία ενός Ευρωπαϊκού Πλαισίου Ικανοτήτων Drones ευθυγραμμισμένου με το DigComp 3.0 για την τυποποίηση των δεξιοτήτων drones στον κατασκευαστικό κλάδο."
       },
       "openPlatform": {
         "title": "Ανοικτή πλατφόρμα",
@@ -135,7 +135,7 @@
     "cards": {
       "upskill": {
         "title": "Αναβάθμιση δεξιοτήτων του εργατικού δυναμικού",
-        "description": "Παροχή σε εργάτες του κατασκευαστικού τομέα επιπέδου EQF 4–5 βασικών ψηφιακών δεξιοτήτων για να υιοθετήσουν με αυτοπεποίθηση drones και αναδυόμενες τεχνολογίες στην καθημερινή τους εργασία."
+        "description": "Παροχή σε εργάτες του κατασκευαστικού τομέα επιπέδου EQF 3–5 βασικών ψηφιακών δεξιοτήτων για να υιοθετήσουν με αυτοπεποίθηση drones και αναδυόμενες τεχνολογίες στην καθημερινή τους εργασία."
       },
       "modernise": {
         "title": "Εκσυγχρονισμός της κατάρτισης",
@@ -221,7 +221,7 @@
     "intro": "Το Drone4Build παρέχει καινοτόμα χαρακτηριστικά σχεδιασμένα να φέρουν επανάσταση στις κατασκευές σε ολόκληρη την Ευρώπη. Οι λύσεις μας προσφέρουν σύγχρονα εργαλεία και αξιοποιήσιμη πληροφόρηση για ένα πιο αποδοτικό, συμμορφούμενο και μελλοντικά έτοιμο δομημένο περιβάλλον.",
     "outcomes": {
       "title": "Μετασχηματιστικά αποτελέσματα",
-      "description": "Μέχρι τον Δεκέμβριο 2027, το Drone4Build θα παραδώσει απτά αποτελέσματα για τον κατασκευαστικό τομέα της Ευρώπης, συμπεριλαμβανομένων έτοιμων προς χρήση προγραμμάτων σπουδών, μιας ανοικτής πλατφόρμας μάθησης και πλαισίων ικανοτήτων που θα αναδιαμορφώσουν τον τρόπο που οι επαγγελματίες προσεγγίζουν την ανακαίνιση και την ενεργειακή αναβάθμιση."
+      "description": "Μέχρι τον Νοέμβριο 2027, το Drone4Build θα παραδώσει απτά αποτελέσματα για τον κατασκευαστικό τομέα της Ευρώπης, συμπεριλαμβανομένων έτοιμων προς χρήση προγραμμάτων σπουδών, μιας ανοικτής πλατφόρμας μάθησης και πλαισίων ικανοτήτων που θα αναδιαμορφώσουν τον τρόπο που οι επαγγελματίες προσεγγίζουν την ανακαίνιση και την ενεργειακή αναβάθμιση."
     },
     "keyOutputs": {
       "title": "Βασικά αποτελέσματα",
@@ -249,7 +249,7 @@
         "description": "Εργάτες κατασκευών που αποκτούν πρωτοποριακές δεξιότητες drones μέσω πιλοτικών μαθημάτων."
       },
       "countries": {
-        "title": "Χώρες της ΕΕ",
+        "title": "Χώρες-εταίροι",
         "description": "Χώρες-εταίροι που συνεργάζονται για τον μετασχηματισμό της εκπαίδευσης στις κατασκευές."
       },
       "years": {
@@ -1178,7 +1178,7 @@
         },
         {
           "label": "Duration",
-          "value": "September 2025 - December 2027 (28 months)"
+          "value": "December 2025 - November 2027 (24 months)"
         },
         {
           "label": "Coordinator",
@@ -1216,7 +1216,7 @@
           "label": "WP3",
           "title": "Training Programme Development",
           "lead": "FLC",
-          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 4-5 construction professionals."
+          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 3-5 construction professionals."
         },
         {
           "label": "WP4",
@@ -1636,7 +1636,12 @@
       "events": [
         {
           "date": "September 2025",
-          "label": "Project start and consortium formation",
+          "label": "Informal meetup and get-to-know each other call before the Project start",
+          "completed": true
+        },
+        {
+          "date": "December 2025",
+          "label": "Project and work package 1 & 2 start",
           "completed": true
         },
         {
@@ -1666,18 +1671,20 @@
         },
         {
           "date": "October 2026",
-          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries"
+          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries",
+          "completed": true
         },
         {
           "date": "December 2026",
-          "label": "Final module refinements, translations, and deployment on the training platform"
+          "label": "Final module refinements, translations, and deployment on the training platform",
+          "completed": true
         },
         {
-          "date": "2027",
-          "label": "Pilot delivery, train-the-trainer rollout, and dissemination phase"
+          "date": "February 2027",
+          "label": "Train-the-Trainer workshop and TPM 3 in Athens"
         },
         {
-          "date": "December 2027",
+          "date": "November 2027",
           "label": "Project completion"
         }
       ]

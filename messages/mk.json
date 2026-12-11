@@ -104,7 +104,7 @@
   },
   "inspire": {
     "title": "Инспирирајте реновирања подготвени за иднината",
-    "paragraph1": "Drone4Build е иновативно партнерство за соработка Еразмус+ кое го поврзува традиционалното занаетчиство со дигиталната трансформација во градежниот сектор на Европа. Седум партнери од пет земји на ЕУ се обединија за да развијат револуционерни програми за обука и отворена платформа за учење за употреба на дронови во проекти за реновирање и ретрофитинг.",
+    "paragraph1": "Drone4Build е иновативно партнерство за соработка Еразмус+ кое го поврзува традиционалното занаетчиство со дигиталната трансформација во градежниот сектор на Европа. Пет европски земји се обединија за да развијат револуционерни програми за обука и отворена платформа за учење за употреба на дронови во проекти за реновирање и ретрофитинг.",
     "paragraph2": "Усогласувајќи се со Индустрија 5.0 и Европскиот зелен договор, Drone4Build ги оснажува градежните професионалци со напредни дигитални вештини, правејќи ги реновирањата побезбедни, побрзи и поенергетски ефикасни. Нашиот сеопфатен пристап комбинира практична обука, стратешки рамки и градење на заедница за да го трансформира начинот на кој Европа гради и реновира."
   },
   "about": {
@@ -116,7 +116,7 @@
       },
       "strategic": {
         "title": "Стратешка основа",
-        "description": "Изградба на Европска рамка за компетенции за дронови усогласена со DigComp 2.2 за стандардизирање на вештините за дронови во целата градежна индустрија."
+        "description": "Изградба на Европска рамка за компетенции за дронови усогласена со DigComp 3.0 за стандардизирање на вештините за дронови во целата градежна индустрија."
       },
       "openPlatform": {
         "title": "Отворена платформа",
@@ -135,7 +135,7 @@
     "cards": {
       "upskill": {
         "title": "Надградба на вештините на работната сила",
-        "description": "Обезбедување на градежни работници на ниво EQF 4–5 со основни дигитални вештини за самоуверено усвојување на дронови и нови технологии во нивната секојдневна работа."
+        "description": "Обезбедување на градежни работници на ниво EQF 3–5 со основни дигитални вештини за самоуверено усвојување на дронови и нови технологии во нивната секојдневна работа."
       },
       "modernise": {
         "title": "Модернизација на обуката",
@@ -221,7 +221,7 @@
     "intro": "Drone4Build испорачува врвни карактеристики дизајнирани да го револуционизираат градежништвото низ Европа. Нашите решенија обезбедуваат модерни алатки и применлива интелигенција за поефикасна, усогласена и подготвена градежна средина.",
     "outcomes": {
       "title": "Трансформативни резултати",
-      "description": "До декември 2027, Drone4Build ќе испорача опипливи резултати за градежниот сектор на Европа, вклучувајќи готови наставни програми, отворена платформа за учење и рамки за компетенции кои ќе го преобликуваат начинот на кој професионалците пристапуваат кон реновирање и ретрофитинг."
+      "description": "До ноември 2027, Drone4Build ќе испорача опипливи резултати за градежниот сектор на Европа, вклучувајќи готови наставни програми, отворена платформа за учење и рамки за компетенции кои ќе го преобликуваат начинот на кој професионалците пристапуваат кон реновирање и ретрофитинг."
     },
     "keyOutputs": {
       "title": "Клучни резултати",
@@ -249,7 +249,7 @@
         "description": "Градежни работници кои стекнуваат најсовремени вештини за дронови преку пилот курсеви."
       },
       "countries": {
-        "title": "Земји на ЕУ",
+        "title": "Партнерски земји",
         "description": "Партнерски нации кои соработуваат за трансформација на градежното образование."
       },
       "years": {
@@ -1178,7 +1178,7 @@
         },
         {
           "label": "Duration",
-          "value": "September 2025 - December 2027 (28 months)"
+          "value": "December 2025 - November 2027 (24 months)"
         },
         {
           "label": "Coordinator",
@@ -1216,7 +1216,7 @@
           "label": "WP3",
           "title": "Training Programme Development",
           "lead": "FLC",
-          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 4-5 construction professionals."
+          "description": "Designs blended curricula with face-to-face and online components, covering drone operations, data processing, safety, and regulatory compliance for EQF level 3-5 construction professionals."
         },
         {
           "label": "WP4",
@@ -1636,7 +1636,12 @@
       "events": [
         {
           "date": "September 2025",
-          "label": "Project start and consortium formation",
+          "label": "Informal meetup and get-to-know each other call before the Project start",
+          "completed": true
+        },
+        {
+          "date": "December 2025",
+          "label": "Project and work package 1 & 2 start",
           "completed": true
         },
         {
@@ -1666,18 +1671,20 @@
         },
         {
           "date": "October 2026",
-          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries"
+          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries",
+          "completed": true
         },
         {
           "date": "December 2026",
-          "label": "Final module refinements, translations, and deployment on the training platform"
+          "label": "Final module refinements, translations, and deployment on the training platform",
+          "completed": true
         },
         {
-          "date": "2027",
-          "label": "Pilot delivery, train-the-trainer rollout, and dissemination phase"
+          "date": "February 2027",
+          "label": "Train-the-Trainer workshop and TPM 3 in Athens"
         },
         {
-          "date": "December 2027",
+          "date": "November 2027",
           "label": "Project completion"
         }
       ]
