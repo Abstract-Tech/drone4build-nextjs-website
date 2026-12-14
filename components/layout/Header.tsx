@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "framer-motion";
@@ -30,6 +30,21 @@ const Header: React.FC = () => {
   const getLanguageLabel = (localeCode: string) =>
     t(`languageNames.${localeCode}`);
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+
+    const htmlOverflow = document.documentElement.style.overflow;
+    const bodyOverflow = document.body.style.overflow;
+
+    document.documentElement.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.documentElement.style.overflow = htmlOverflow;
+      document.body.style.overflow = bodyOverflow;
+    };
+  }, [mobileOpen]);
 
   const dropdownTriggerClasses =
     "flex items-center justify-between px-3 py-1.5 border border-[var(--border-soft)] rounded-full text-[0.875rem] font-semibold text-[var(--brand-blue)] hover:text-[var(--brand-orange)] transition";
@@ -125,6 +140,12 @@ const Header: React.FC = () => {
                 {t("projectPage")}
               </Link>
               <Link
+                href="/news"
+                className={getDesktopNavLinkClassName("/news")}
+              >
+                {t("news")}
+              </Link>
+              <Link
                 href="/contact"
                 className={getDesktopNavLinkClassName("/contact")}
               >
@@ -198,7 +219,7 @@ const Header: React.FC = () => {
               className="fixed inset-0 z-30 bg-slate-900/20 md:hidden"
               onClick={() => setMobileOpen(false)}
             />
-            <div className="absolute left-0 right-0 top-full z-40 border-t border-(--border-soft) bg-white px-4 py-5 space-y-4 shadow-2xl ring-1 ring-slate-900/5 md:hidden">
+            <div className="absolute left-0 right-0 top-full z-40 min-h-[calc(100dvh-4rem)] border-t border-(--border-soft) bg-white px-4 py-5 space-y-4 shadow-2xl ring-1 ring-slate-900/5 md:hidden">
               <Link
                 href="/partners"
                 onClick={() => setMobileOpen(false)}
@@ -220,6 +241,13 @@ const Header: React.FC = () => {
                 className={getMobileNavLinkClassName("/project")}
               >
                 {t("projectPage")}
+              </Link>
+              <Link
+                href="/news"
+                onClick={() => setMobileOpen(false)}
+                className={getMobileNavLinkClassName("/news")}
+              >
+                {t("news")}
               </Link>
               <Link
                 href="/contact"
@@ -257,34 +285,43 @@ const Header: React.FC = () => {
                 </a>
               </div>
               <div className="pt-2">
-                <div className="mb-2 text-sm font-semibold text-(--brand-blue)">
-                  {t("language")}
-                </div>
-                <div className="grid grid-cols-2 gap-2">
-                  {LOCALE_DISPLAY.map((lang) => {
-                    const isActive = lang.locale === locale;
-                    return (
-                      <button
+                <DropdownMenu>
+                  <DropdownMenuTrigger
+                    id="mobile-language-menu-trigger"
+                    aria-label={t("language")}
+                    className={cn(
+                      dropdownTriggerClasses,
+                      "w-full justify-between px-4 py-3",
+                    )}
+                  >
+                    <span className="flex items-center gap-2">
+                      <span>{selectedLang.flag}</span>
+                      {getLanguageLabel(locale)}
+                    </span>
+                    <ChevronDown className="size-4" />
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent
+                    id="mobile-language-menu-content"
+                    align="start"
+                    className="w-[var(--radix-dropdown-menu-trigger-width)] min-w-0 bg-white border border-(--border-soft) shadow-soft rounded-lg p-1"
+                  >
+                    {LOCALE_DISPLAY.map((lang) => (
+                      <DropdownMenuItem
                         key={lang.label}
-                        type="button"
                         onClick={() => {
                           setMobileOpen(false);
                           router.replace(pathname, {
                             locale: lang.locale,
                           });
                         }}
-                        className={`flex items-center justify-center gap-2 rounded-full border px-3 py-2 text-sm font-semibold transition ${
-                          isActive
-                            ? "border-(--brand-orange) bg-(--brand-orange) text-white"
-                            : "border-(--border-soft) text-(--brand-blue) hover:border-(--brand-orange) hover:text-(--brand-orange)"
-                        }`}
+                        className="w-full flex items-center gap-2 font-semibold text-sm text-(--brand-blue) hover:text-(--brand-orange) transition"
                       >
-                        <span>{lang.flag}</span>
+                        <span className="text-lg">{lang.flag}</span>
                         {getLanguageLabel(lang.locale)}
-                      </button>
-                    );
-                  })}
-                </div>
+                      </DropdownMenuItem>
+                    ))}
+                  </DropdownMenuContent>
+                </DropdownMenu>
               </div>
             </div>
           </>

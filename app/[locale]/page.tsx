@@ -7,7 +7,6 @@ import WorkPackagesSection from "./_components/WorkPackagesSection";
 import ImpactSection from "./_components/ImpactSection";
 import GetInvolvedSection from "./_components/GetInvolvedSection";
 import PartnersSection from "./_components/PartnersSection";
-import SocialSection from "./_components/SocialSection";
 import ConnectSection from "./_components/ConnectSection";
 
 export default function Home() {
@@ -23,7 +22,6 @@ export default function Home() {
         <ImpactSection />
         <GetInvolvedSection />
         <PartnersSection />
-        <SocialSection />
         <ConnectSection />
       </div>
     </main>

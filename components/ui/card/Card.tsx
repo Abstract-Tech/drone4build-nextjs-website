@@ -30,10 +30,11 @@ const cardHoverMotion = {
 };
 
 type CardProps = {
+  animated?: boolean;
   className?: string;
 } & Omit<HTMLMotionProps<"article">, "className">;
 
-function Card({ className, ...props }: CardProps) {
+function Card({ animated = true, className, ...props }: CardProps) {
   return (
     <motion.article
       data-slot="card"
@@ -41,8 +42,8 @@ function Card({ className, ...props }: CardProps) {
         "rounded-xl border border-slate-200 bg-white p-5 shadow-soft",
         className,
       )}
-      variants={cardVariants}
-      whileHover={cardHoverMotion}
+      variants={animated ? cardVariants : undefined}
+      whileHover={animated ? cardHoverMotion : undefined}
       {...props}
     />
   );

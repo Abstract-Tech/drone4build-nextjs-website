@@ -40,7 +40,7 @@ const blockVariants: Variants = {
 
 const Footer: React.FC = () => {
   const t = useTranslations("footer");
-  const year = new Date().getFullYear();
+  const year = "2025-2027";
 
   return (
     <motion.footer

@@ -18,7 +18,7 @@ const hoverMotion = {
 
 const partners = [
   { name: "Abstract", src: "/partner-abstract-logo.png" },
-  { name: "BBSN", src: "/partner-BBSN-logo.png" },
+  { name: "Bau Bildung e.V.", src: "/partner-BB-logo.png" },
   { name: "FLC", src: "/partner-FLC-logo.png" },
   { name: "HD", src: "/partner-HD-logo.png" },
   { name: "KS", src: "/partner-KS-logo.png" },

@@ -65,9 +65,11 @@ function PartnerProfileCard({
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div className="min-w-0 flex-1">
               <h3 className="text-2xl text-(--brand-blue)">{name}</h3>
-              <p className="mt-1 text-sm italic text-slate-500">
-                {legalName}
-              </p>
+              {legalName && legalName !== name ? (
+                <p className="mt-1 text-sm italic text-slate-500">
+                  {legalName}
+                </p>
+              ) : null}
               <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-(--brand-orange)">
                 {role}
               </p>

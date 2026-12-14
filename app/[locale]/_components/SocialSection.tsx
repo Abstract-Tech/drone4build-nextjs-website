@@ -53,7 +53,7 @@ const SocialSection: React.FC = () => {
   }, [shouldLoadWidget]);
 
   return (
-    <section className="border-b border-(--border-soft) bg-slate-50 px-4 py-10 md:px-6">
+    <section className="border-b border-(--border-soft) bg-white px-4 py-10 md:px-6">
       <div className="mx-auto max-w-7xl">
         <SectionTitle>{t("title")}</SectionTitle>
 

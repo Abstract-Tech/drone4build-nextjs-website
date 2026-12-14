@@ -11,6 +11,8 @@ const buttonVariants = cva(
       variant: {
         default:
           "bg-(--brand-orange) hover:opacity-90",
+        outline:
+          "border border-(--brand-blue) bg-white text-(--brand-blue) hover:bg-(--brand-blue) hover:text-white",
       },
       size: {
         sm: "px-4 py-2 text-xs",
