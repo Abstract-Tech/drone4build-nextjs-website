@@ -94,7 +94,7 @@ export default function NewsNewsletterSection({
         >
           <TabsTrigger
             value="first"
-            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors focus:ring-0 focus:outline-none focus-visible:ring-0 focus-visible:outline-none hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
+            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors focus:ring-0 focus:outline-none focus-visible:rounded-md hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
           >
             {activeTab === "first" ? (
               <motion.span
@@ -113,7 +113,7 @@ export default function NewsNewsletterSection({
           </TabsTrigger>
           <TabsTrigger
             value="second"
-            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors focus:ring-0 focus:outline-none focus-visible:ring-0 focus-visible:outline-none hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
+            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors focus:ring-0 focus:outline-none focus-visible:rounded-md hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
           >
             {activeTab === "second" ? (
               <motion.span
