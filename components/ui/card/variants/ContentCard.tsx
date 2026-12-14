@@ -15,6 +15,7 @@ type ContentCardAction = {
 
 type ContentCardProps = {
   action?: ContentCardAction;
+  animated?: boolean;
   className?: string;
   title: ReactNode;
   description: ReactNode;
@@ -28,6 +29,7 @@ type ContentCardProps = {
 
 function ContentCard({
   action,
+  animated = true,
   className,
   title,
   description,
@@ -52,7 +54,10 @@ function ContentCard({
     ) : null);
 
   return (
-    <Card className={cn("flex flex-col px-5 pb-4 pt-4", className)}>
+    <Card
+      animated={animated}
+      className={cn("flex flex-col px-5 pb-4 pt-4", className)}
+    >
       <div
         className={cn(
           "mb-3 flex items-center gap-3",

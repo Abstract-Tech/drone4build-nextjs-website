@@ -94,7 +94,7 @@ export default function NewsNewsletterSection({
         >
           <TabsTrigger
             value="first"
-            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
+            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors focus:ring-0 focus:outline-none focus-visible:ring-0 focus-visible:outline-none hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
           >
             {activeTab === "first" ? (
               <motion.span
@@ -113,7 +113,7 @@ export default function NewsNewsletterSection({
           </TabsTrigger>
           <TabsTrigger
             value="second"
-            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
+            className="relative flex min-h-16 flex-1 flex-col items-start justify-center gap-1 rounded-none border-b-2 border-transparent bg-transparent px-1 py-3 text-left transition-colors focus:ring-0 focus:outline-none focus-visible:ring-0 focus-visible:outline-none hover:bg-transparent hover:text-(--brand-orange) data-[state=active]:border-transparent data-[state=active]:bg-transparent data-[state=active]:text-(--brand-blue) data-[state=active]:shadow-none data-[state=active]:hover:text-(--brand-blue)"
           >
             {activeTab === "second" ? (
               <motion.span
@@ -143,7 +143,7 @@ export default function NewsNewsletterSection({
             <TabsContent value={activeTab} forceMount>
               {activeTab === "first" ? (
                 <div className="grid gap-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-[var(--shadow-soft)] md:grid-cols-[minmax(220px,320px)_1fr] md:gap-10 md:p-8">
-                  <div className="relative mx-auto w-full max-w-sm md:max-w-none">
+                  <div className="relative mx-auto h-fit w-full max-w-sm self-start md:max-w-none">
                     <div className="absolute inset-4 -bottom-4 -right-3 rounded-xl bg-(--brand-orange) opacity-90" />
                     <div className="relative aspect-[1/1.414] overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl/20">
                       <Image
@@ -206,7 +206,7 @@ export default function NewsNewsletterSection({
                 </div>
               ) : (
                 <div className="grid gap-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-[var(--shadow-soft)] md:grid-cols-[minmax(220px,320px)_1fr] md:gap-10 md:p-8">
-                  <div className="relative mx-auto w-full max-w-sm md:max-w-none">
+                  <div className="relative mx-auto h-fit w-full max-w-sm self-start md:max-w-none">
                     <div className="absolute inset-4 -bottom-4 -right-3 rounded-xl bg-(--brand-orange) opacity-90" />
                     <div className="relative flex aspect-[1/1.414] flex-col items-center justify-center overflow-hidden rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-6 text-center">
                       <span className="absolute left-4 top-4 font-display text-5xl leading-none text-(--brand-blue)/15">

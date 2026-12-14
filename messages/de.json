@@ -1484,282 +1484,662 @@
   },
   "resultsPage": {
     "hero": {
-      "eyebrow": "Project Deliverables",
-      "title": "Project Results & Deliverables",
-      "description": "Drone4Build produces open-access research, frameworks, and training resources to advance drone skills in Europe's construction sector. Here you can explore our published outputs and what is coming next."
+      "eyebrow": "Projekt-Ergebnisse",
+      "title": "Projektergebnisse & Deliverables",
+      "description": "Drone4Build entwickelt frei zugängliche Forschungsergebnisse, Kompetenzrahmen und Schulungsangebote, um Drohnenkenntnisse im europäischen Bausektor voranzubringen. Hier können Sie unsere veröffentlichten Ergebnisse und die nächsten Schritte entdecken."
     },
-    "published": {
-      "sections": [
-        {
-          "title": "A2.1 Strategic Report on Drone Skills in the Construction Sector",
-          "tags": [
-            {
-              "label": "Published",
-              "variant": "orange"
-            },
-            {
-              "label": "WP2"
-            },
-            {
-              "label": "Lead: K&S Centre"
-            },
-            {
-              "label": "Delivered: March 2026"
-            }
-          ],
-          "summary": "This strategic analysis maps the skills landscape for drone technology in construction, with a focus on renovation and retrofitting. Developed through desk research, expert contributions, and cross-country stakeholder input, the report identifies capability gaps and sets out a technology roadmap for the sector.",
-          "cta": {
-            "href": "/reports/a2-1-strategic-report-on-drone-skills.pdf",
-            "download": "A2.1 Strategic Report on Drone Skills.pdf",
-            "label": "Download the Full Report"
+    "workPackages": [
+      {
+        "id": "wp1",
+        "title": "WP1 – Projektmanagement & Qualitätssicherung",
+        "tags": [
+          {
+            "label": "Laufend",
+            "variant": "orange"
           },
-          "findings": [
-            {
-              "title": "Five Priority Skill Domains",
-              "description": "Operational and flight skills, technical and sensor knowledge, data processing and digital integration, BIM workflow integration, and business and organisational skills were identified as the core capability areas."
-            },
-            {
-              "title": "Three-Phase Roadmap",
-              "description": "The report defines a phased pathway from current operational adoption through integrated BIM and digital-twin workflows to longer-term autonomous and advanced BVLOS-enabled ecosystems."
-            },
-            {
-              "title": "EU Regulatory Analysis",
-              "description": "The study reviews the EASA regulatory landscape across partner countries, covering Open, Specific, and Certified categories relevant to construction drone operations."
-            }
-          ]
-        },
-        {
-          "title": "A2.2 - Integrated Report on Stakeholder Engagement Workshops",
-          "tags": [
-            {
-              "label": "Published",
-              "variant": "orange"
-            },
-            {
-              "label": "WP2"
-            },
-            {
-              "label": "Lead: K&S Centre"
-            },
-            {
-              "label": "Delivered: July 2026"
-            }
-          ],
-          "summary": "This integrated report consolidates the evidence from five national stakeholder engagement workshops conducted in May 2026. Construction professionals, drone operators, VET trainers, and researchers validated the A2.1 strategic report findings, confirmed skills gaps, and provided actionable recommendations for the training curriculum and competency framework. The report also proposes a modular training programme architecture comprising four training courses, each structured into basic and advanced modules, along with a dedicated programme for trainers to be developed in WP4.",
-          "cta": {
-            "href": "/reports/a2-2-integrated-report-on-stakeholder-engagement-workshops.pdf",
-            "download": "A2.2 Integrated Report on Stakeholder Engagement Workshops.pdf",
-            "label": "Download the Full Report"
+          {
+            "label": "WP1"
           },
-          "findings": [
-            {
-              "title": "Cross-Country Validation",
-              "description": "126 stakeholders across five countries confirmed priority skills needs and training expectations."
-            },
-            {
-              "title": "Curriculum Architecture",
-              "description": "Four courses with basic and advanced modules, plus a dedicated train-the-trainer programme."
-            },
-            {
-              "title": "Strategic Report Improvements",
-              "description": "Evidence-driven refinements to A2.1, including differentiated country readiness analysis."
-            }
-          ]
-        },
-        {
-          "title": "A2.3 - Drone Competency Framework aligned with DigComp 3.0",
-          "tags": [
-            {
-              "label": "Published",
-              "variant": "orange"
-            },
-            {
-              "label": "WP2"
-            },
-            {
-              "label": "Lead: Hellenic Drones"
-            },
-            {
-              "label": "Delivered: July 2026"
-            }
-          ],
-          "summary": "The third and integrative output of WP2, this evidence-based framework defines the essential skills, knowledge, and competencies required for construction professionals engaged in drone-enabled workflows. Aligned with DigComp 3.0, EASA regulatory categories, and EQF proficiency levels 3-5, it serves as the structural backbone of the Drone4Build VET curriculum.",
-          "cta": {
-            "href": "/reports/a2-3-drone-competency-framework.pdf",
-            "download": "A2.3 Drone Competency Framework.pdf",
-            "label": "Download the Full Report"
+          {
+            "label": "Leitung: Abstract Technology"
           },
-          "findings": [
-            {
-              "title": "6 Domains, 24 Areas, 80+ Descriptors",
-              "description": "A comprehensive competency mapping matrix covering technical, digital, and professional dimensions."
+          {
+            "label": "September 2025 – Dezember 2027"
+          }
+        ],
+        "summary": "Abstract Technology koordiniert das Drone4Build-Konsortium aus sieben Partnern in Deutschland, Spanien, Griechenland, Italien und Nordmazedonien. WP1 umfasst die Planung, Budget- und Deliverable-Verfolgung, die Berichterstattung an die Erasmus+-Nationalagentur sowie die Qualitätssicherung in allen Arbeitspaketen. Das Monitoring konzentriert sich auf drei Bereiche: die Effizienz des Projektmanagements, die Wirksamkeit der Verbreitung und die Gesamtwirkung des Projekts im Hinblick auf seine Ziele.",
+        "tabs": [
+          {
+            "id": "wp1-coordination",
+            "code": "01",
+            "label": "Konsortialkoordination",
+            "title": "Konsortialkoordination",
+            "tags": [],
+            "summary": "Ein gemeinsamer Arbeitsplan, regelmäßige Online-Partnertreffen und ein gemeinsamer Deliverable-Tracker halten alle sieben Partner bei Umfang, Zeitplan und Budget auf Kurs. Der Koordinator übernimmt die Kommunikation mit der Nationalagentur und erstellt die Zwischen- und Abschlussberichte.",
+            "findings": [
+              {
+                "title": "7 Partner, 5 Länder",
+                "description": "VET-Anbieter, Bauverbände, Drohnenexperten und ein Unternehmen für Open-Source-Lerntechnologie."
+              },
+              {
+                "title": "Deliverable-Verfolgung",
+                "description": "Jede Aktivität hat einen federführenden Partner, einen Zeitplan und ein erwartetes Ergebnis, die über alle fünf Arbeitspakete hinweg verfolgt werden."
+              },
+              {
+                "title": "Erasmus+-Berichterstattung",
+                "description": "Zwischen- und Abschlussberichte an die Nationalagentur über Fortschritt, Ergebnisse und Verwendung der Fördermittel."
+              }
+            ]
+          },
+          {
+            "id": "wp1-quality",
+            "code": "02",
+            "label": "Qualität & Monitoring",
+            "title": "Qualität & Monitoring",
+            "tags": [],
+            "summary": "Fortschritt und Qualität werden anhand definierter Indikatoren für jedes Arbeitspaket gemessen. Fragebögen zur Zufriedenheit der Teilnehmenden, Peer-Reviews der Deliverables durch die Partner und die Validierung durch Experten stellen sicher, dass jedes Ergebnis vor der Veröffentlichung für den Bausektor relevant ist.",
+            "findings": [
+              {
+                "title": "Drei Monitoringbereiche",
+                "description": "Managementeffizienz, Wirksamkeit der Verbreitung und Gesamtwirkung des Projekts."
+              },
+              {
+                "title": "Feedback der Teilnehmenden",
+                "description": "Zufriedenheitsfragebögen nach Workshops, Roundtables, Pilotprojekten und Schulungsaktivitäten."
+              },
+              {
+                "title": "Peer-reviewte Ergebnisse",
+                "description": "Berichte und Schulungsmodule werden vor ihrer Veröffentlichung von Partnern und externen Experten geprüft."
+              }
+            ]
+          },
+          {
+            "id": "wp1-meetings",
+            "code": "03",
+            "label": "Transnationale Treffen",
+            "title": "Transnationale Treffen",
+            "tags": [],
+            "summary": "Präsenztreffen der Partner markieren die wichtigsten Meilensteine des Projekts und ergänzen die regelmäßigen Online-Koordinierungsgespräche.",
+            "findings": [
+              {
+                "title": "Berlin, February 2026",
+                "description": "Auftakttreffen beim Koordinator."
+              },
+              {
+                "title": "Madrid, September 2026",
+                "description": "Zweites Treffen mit Schwerpunkt auf dem WP3-Lehrplan und den Schulungsmaterialien."
+              },
+              {
+                "title": "Greece & Italy, 2027",
+                "description": "Drittes Treffen mit Train-the-Trainer in Griechenland; Abschlusstreffen in Italien."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wp2",
+        "title": "WP2 – Digitales Kompetenzökosystem für Drohnen",
+        "tags": [
+          {
+            "label": "Abgeschlossen",
+            "variant": "orange"
+          },
+          {
+            "label": "WP2"
+          },
+          {
+            "label": "Leitung: K&S Centre"
+          },
+          {
+            "label": "Abgeschlossen: Juli 2026"
+          }
+        ],
+        "summary": "WP2 built the evidence base for the whole project. Through desk research, expert input and stakeholder workshops in five partner countries, the consortium mapped the drone skills needed for renovation and retrofitting, validated them with 126 stakeholders, and translated them into a competency framework aligned with DigComp 3.0 and EQF levels 3–5. Together, the three outputs below are the foundation of the Drone4Build curriculum developed in WP3.",
+        "tabs": [
+          {
+            "id": "wp2-a21",
+            "code": "A2.1",
+            "label": "Strategic Report",
+            "title": "Strategic Report on Drone Skills in the Construction Sector",
+            "tags": [
+              {
+                "label": "Veröffentlicht",
+                "variant": "orange"
+              },
+              {
+                "label": "Leitung: K&S Centre"
+              },
+              {
+                "label": "Veröffentlicht: März 2026"
+              }
+            ],
+            "summary": "This strategic analysis maps the skills landscape for drone technology in construction, with a focus on renovation and retrofitting. Developed through desk research, expert contributions, and cross-country stakeholder input, the report identifies capability gaps and sets out a technology roadmap for the sector.",
+            "cta": {
+              "href": "/reports/a2-1-strategic-report-on-drone-skills.pdf",
+              "download": "A2.1 Strategic Report on Drone Skills.pdf",
+              "label": "Download the full report"
             },
-            {
-              "title": "DigComp 3.0 Aligned",
-              "description": "Cross-referenced with the 2025 European Digital Competence Framework for Citizens."
+            "findings": [
+              {
+                "title": "Five Priority Skill Domains",
+                "description": "Operational and flight skills, technical and sensor knowledge, data processing and digital integration, BIM workflow integration, and business and organisational skills were identified as the core capability areas."
+              },
+              {
+                "title": "Three-Phase Roadmap",
+                "description": "The report defines a phased pathway from current operational adoption through integrated BIM and digital-twin workflows to longer-term autonomous and advanced BVLOS-enabled ecosystems."
+              },
+              {
+                "title": "EU Regulatory Analysis",
+                "description": "The study reviews the EASA regulatory landscape across partner countries, covering Open, Specific, and Certified categories relevant to construction drone operations."
+              }
+            ]
+          },
+          {
+            "id": "wp2-a22",
+            "code": "A2.2",
+            "label": "Stakeholder Workshops",
+            "title": "Integrated Report on Stakeholder Engagement Workshops",
+            "tags": [
+              {
+                "label": "Veröffentlicht",
+                "variant": "orange"
+              },
+              {
+                "label": "Leitung: K&S Centre"
+              },
+              {
+                "label": "Veröffentlicht: Juli 2026"
+              }
+            ],
+            "summary": "This integrated report consolidates the evidence from five national stakeholder engagement workshops conducted in May 2026. Construction professionals, drone operators, VET trainers, and researchers validated the A2.1 strategic report findings, confirmed skills gaps, and provided actionable recommendations for the training curriculum and competency framework. The report also proposes a modular training programme architecture comprising four training courses, each structured into basic and advanced modules, along with a dedicated programme for trainers to be developed in WP4.",
+            "cta": {
+              "href": "/reports/a2-2-integrated-report-on-stakeholder-engagement-workshops.pdf",
+              "download": "A2.2 Integrated Report on Stakeholder Engagement Workshops.pdf",
+              "label": "Download the full report"
             },
-            {
-              "title": "EQF Levels 3-5",
-              "description": "Proficiency descriptors mapped to the European Qualifications Framework for VET recognition."
-            }
-          ]
-        }
-      ]
-    },
-    "workshops": {
-      "title": "Stakeholder Validation Workshops (A2.2)",
-      "description": "In May 2026, Drone4Build conducted stakeholder engagement workshops in all five partner countries. Drone operators, construction specialists, VET trainers, and researchers reviewed the strategic report findings and validated the identified skills gaps, directly shaping the upcoming curriculum.",
-      "countries": [
-        {
-          "flag": "🇩🇪",
-          "label": "Germany"
-        },
-        {
-          "flag": "🇬🇷",
-          "label": "Greece"
-        },
-        {
-          "flag": "🇮🇹",
-          "label": "Italy"
-        },
-        {
-          "flag": "🇲🇰",
-          "label": "North Macedonia"
-        },
-        {
-          "flag": "🇪🇸",
-          "label": "Spain"
-        }
-      ]
-    },
-    "inProgress": {
-      "eyebrow": "In Progress",
-      "title": "WP3 - Drone4Build Training Programme & Curriculum",
-      "subtitle": "Blended Learning Curriculum Development",
-      "tags": [
-        {
-          "label": "In Progress",
-          "variant": "orange"
-        },
-        {
-          "label": "WP3"
-        },
-        {
-          "label": "Lead: FLC"
-        },
-        {
-          "label": "Begin: July 2026"
-        }
-      ],
-      "summary": "Building directly on the competency framework (A2.3) and workshop recommendations (A2.2), the consortium is now developing a blended learning curriculum. The programme combines face-to-face workshops with interactive online modules delivered through the Drone4Build e-learning platform, covering drone operations, photogrammetric data processing, regulatory compliance, and BIM integration for renovation and retrofitting.",
-      "findings": [
-        {
-          "title": "4 Courses, 8 Modules",
-          "description": "Basic and advanced modules across all competency domains, from flight operations to thermal analysis."
-        },
-        {
-          "title": "Multilingual Delivery",
-          "description": "Training content in English, German, Spanish, Greek, Italian, and Macedonian."
-        },
-        {
-          "title": "Interactive E-Learning",
-          "description": "Course delivery on platform built on open source technology: OpenEdx with gamified assessments and practical exercises."
-        }
-      ]
-    },
-    "comingNext": {
-      "title": "Coming Next",
-      "intro": "The next delivery cycle translates the research and workshop findings into practical training, certification references, and collaborative dissemination outputs.",
-      "items": [
-        {
-          "deliverable": "WP4 Pilot Testing & Train-the-Trainer",
-          "description": "Pilot courses in each partner country followed by train-the-trainer workshops to build sustainable VET capacity for drone education across Europe.",
-          "expected": "2027",
-          "status": "Planned",
-          "statusVariant": "orange",
-          "tags": [
-            {
-              "label": "Planned",
-              "variant": "orange"
+            "findings": [
+              {
+                "title": "Cross-Country Validation",
+                "description": "126 stakeholders across five countries confirmed priority skills needs and training expectations."
+              },
+              {
+                "title": "Curriculum Architecture",
+                "description": "Four courses with basic and advanced modules, plus a dedicated train-the-trainer programme."
+              },
+              {
+                "title": "Strategic Report Improvements",
+                "description": "Evidence-driven refinements to A2.1, including differentiated country readiness analysis."
+              }
+            ]
+          },
+          {
+            "id": "wp2-a23",
+            "code": "A2.3",
+            "label": "Competency Framework",
+            "title": "Drone Competency Framework aligned with DigComp 3.0",
+            "tags": [
+              {
+                "label": "Veröffentlicht",
+                "variant": "orange"
+              },
+              {
+                "label": "Leitung: Hellenic Drones"
+              },
+              {
+                "label": "Veröffentlicht: Juli 2026"
+              }
+            ],
+            "summary": "The third and integrative output of WP2, this evidence-based framework defines the essential skills, knowledge, and competencies required for construction professionals engaged in drone-enabled workflows. Aligned with DigComp 3.0, EASA regulatory categories, and EQF proficiency levels 3-5, it serves as the structural backbone of the Drone4Build VET curriculum.",
+            "cta": {
+              "href": "/reports/a2-3-drone-competency-framework.pdf",
+              "download": "A2.3 Drone Competency Framework.pdf",
+              "label": "Download the full report"
             },
-            {
-              "label": "2027"
-            }
-          ]
-        },
-        {
-          "deliverable": "WP5 Industry Collaboration & Sustainability",
-          "description": "Round-table discussions, hackathons, and dissemination events engaging construction companies, manufacturers, policymakers, and associations.",
-          "expected": "Ongoing",
-          "status": "Ongoing",
-          "statusVariant": "light",
-          "tags": [
-            {
-              "label": "Dissemination & Outreach",
-              "variant": "light"
+            "findings": [
+              {
+                "title": "6 Domains, 24 Areas, 80+ Descriptors",
+                "description": "A comprehensive competency mapping matrix covering technical, digital, and professional dimensions."
+              },
+              {
+                "title": "DigComp 3.0 Aligned",
+                "description": "Cross-referenced with the 2025 European Digital Competence Framework for Citizens."
+              },
+              {
+                "title": "EQF Levels 3-5",
+                "description": "Proficiency descriptors mapped to the European Qualifications Framework for VET recognition."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wp3",
+        "title": "WP3 – Drone4Build-Schulungsprogramm & Lehrplan",
+        "tags": [
+          {
+            "label": "In Bearbeitung",
+            "variant": "orange"
+          },
+          {
+            "label": "WP3"
+          },
+          {
+            "label": "Leitung: FLC"
+          },
+          {
+            "label": "Juli – Dezember 2026"
+          }
+        ],
+        "summary": "Building directly on the competency framework (A2.3) and workshop recommendations (A2.2), the consortium is developing a blended learning curriculum. The programme combines face-to-face workshops with interactive online modules delivered through the Drone4Build e-learning platform, covering drone operations, photogrammetric data processing, regulatory compliance, and BIM integration for renovation and retrofitting.",
+        "tabs": [
+          {
+            "id": "wp3-a31",
+            "code": "A3.1",
+            "label": "Curriculum Report",
+            "title": "Report on the Curriculum Training Programme",
+            "tags": [
+              {
+                "label": "Abgeschlossen",
+                "variant": "orange"
+              },
+              {
+                "label": "Leitung: FLC"
+              },
+              {
+                "label": "Veröffentlicht: Oktober 2026"
+              }
+            ],
+            "summary": "The A3.1 report explains how the Drone4Build curriculum was built from the WP2 evidence: the Strategic Technology Roadmap (A2.1), the stakeholder workshop findings (A2.2) and the Drone Competency Framework (A2.3). It defines the learning outcomes, the blended pedagogical approach and the structure of the training programme, and documents the evaluation and expert recommendations that shaped the final modules.",
+            "cta": {
+              "href": "/reports/a3-1-curriculum-report.pdf",
+              "download": "A3.1 Curriculum Report.pdf",
+              "label": "Download the full report"
             },
-            {
-              "label": "Ongoing"
-            }
-          ]
-        }
-      ]
-    },
+            "findings": [
+              {
+                "title": "4 Courses, 8 Modules",
+                "description": "Basic and advanced modules across all competency domains, from flight operations to thermal analysis."
+              },
+              {
+                "title": "Clear Course Pathway",
+                "description": "Drone operations foundations; building inspection and energy assessment; data processing, BIM and digital workflows; advanced applications for sustainable construction."
+              },
+              {
+                "title": "Outcome-Based Design",
+                "description": "Learning outcomes defined with Bloom's taxonomy and a modular, blended structure linked to the competency framework."
+              }
+            ]
+          },
+          {
+            "id": "wp3-a32",
+            "code": "A3.2",
+            "label": "National Validation Workshops",
+            "title": "National Validation Roundtables",
+            "tags": [
+              {
+                "label": "Abgeschlossen",
+                "variant": "orange"
+              },
+              {
+                "label": "Koordiniert von: FLC"
+              },
+              {
+                "label": "October 2026"
+              }
+            ],
+            "summary": "Each partner organised a national roundtable with external experts from construction, drone operations and vocational training to validate the Drone4Build modules before wider roll-out. Experts assessed content, relevance, clarity, difficulty, learning activities, assessment methods and supporting resources, with particular attention to practical use on real renovation projects. The comprehensive report consolidates the national findings into prioritised recommendations for refining the training programme.",
+            "cta": {
+              "href": "/reports/a3-2-validation-roundtables-report.pdf",
+              "download": "A3.2 Validation Roundtables Report.pdf",
+              "label": "Download the full report"
+            },
+            "findings": [
+              {
+                "title": "36 Experts, 5 Countries",
+                "description": "Roundtables in Germany, Greece, Italy, North Macedonia and Spain, each validating specific modules."
+              },
+              {
+                "title": "Full Learning Experience",
+                "description": "Feedback covered accessibility, usability of digital activities, realism of examples and suitability of assessments."
+              },
+              {
+                "title": "Actionable Improvements",
+                "description": "Recommendations on learning resources, national regulatory guidance, assessment alignment, learning hours and prerequisites."
+              }
+            ]
+          },
+          {
+            "id": "wp3-a33",
+            "code": "A3.3",
+            "label": "Open Learning Platform",
+            "title": "Drone4Build Open Learning Platform",
+            "tags": [
+              {
+                "label": "Live",
+                "variant": "orange"
+              },
+              {
+                "label": "Leitung: Abstract Technology"
+              },
+              {
+                "label": "Auf Open edX aufgebaut"
+              }
+            ],
+            "summary": "Developed by Abstract Technology on the open-source Open edX platform, the Open Learning Platform hosts the full Drone4Build training programme for blended delivery. Learners follow the courses online at their own pace, with interactive modules, gamified assessments, practical exercises and guidance videos, available in six languages.",
+            "cta": {
+              "href": "https://training.drone4build.eu",
+              "label": "Access the learning platform"
+            },
+            "findings": [
+              {
+                "title": "Multilingual Delivery",
+                "description": "Training content in English, German, Spanish, Greek, Italian, and Macedonian."
+              },
+              {
+                "title": "Interactive E-Learning",
+                "description": "Course delivery on platform built on open source technology: Open edX with gamified assessments and practical exercises."
+              },
+              {
+                "title": "Open & Accessible",
+                "description": "Open to VET learners, trainers and construction professionals, during and after the project."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wp4",
+        "title": "WP4 – Pilotierung, Schulungsdurchführung & Train-the-Trainer",
+        "tags": [
+          {
+            "label": "Geplant",
+            "variant": "orange"
+          },
+          {
+            "label": "WP4"
+          },
+          {
+            "label": "Januar – September 2027"
+          }
+        ],
+        "summary": "WP4 puts the Drone4Build programme into practice. VET trainers are prepared through train-the-trainer workshops, the courses are pilot-tested with industry experts, and the full training is then delivered to construction professionals and VET learners in every partner country. The experience feeds into a European Drone Trainer Competency Profile that builds lasting VET capacity for drone education across Europe.",
+        "tabs": [
+          {
+            "id": "wp4-a41",
+            "code": "A4.1",
+            "label": "Train-the-Trainer",
+            "title": "Train-the-Trainer Workshops",
+            "tags": [
+              {
+                "label": "Geplant",
+                "variant": "orange"
+              },
+              {
+                "label": "Leitung: Hellenic Drones"
+              },
+              {
+                "label": "Januar – März 2027"
+              }
+            ],
+            "summary": "A capacity-building programme prepares VET trainers and teachers to deliver drone training for the construction sector. It draws on the WP2 skills roadmap and the WP3 training materials, combining interactive learning activities with practical projects that can be carried out in real contexts.",
+            "findings": [
+              {
+                "title": "Built on WP2 & WP3",
+                "description": "Content grounded in the skills roadmap, competency framework and validated modules."
+              },
+              {
+                "title": "Hands-On Learning",
+                "description": "Interactive activities and practical projects tailored to drone-specialised trainers."
+              },
+              {
+                "title": "Hosted in Greece",
+                "description": "Linked to the third transnational partner meeting in early 2027."
+              }
+            ]
+          },
+          {
+            "id": "wp4-a42-a43",
+            "code": "A4.2 – A4.3",
+                "label": "Pilotierung & Durchführung",
+            "title": "Pilot Testing & Delivery of the Drone4Build Training",
+            "tags": [
+              {
+                "label": "Geplant",
+                "variant": "orange"
+              },
+              {
+                "label": "Pilotleitung: IIPLE"
+              },
+              {
+                "label": "2027"
+              }
+            ],
+            "summary": "The courses are first pilot-tested with industry experts in each partner country and refined based on their feedback. The full training is then delivered over around six months, scheduled around the working patterns of construction professionals, with results documented in a delivery report.",
+            "findings": [
+              {
+                "title": "Pilot in Every Country",
+                "description": "Industry experts test the courses and report back before full delivery."
+              },
+              {
+                "title": "Six-Month Delivery",
+                "description": "Blended training for construction workers and VET learners, April to September 2027."
+              },
+              {
+                "title": "Measured Results",
+                "description": "Completion numbers and learning results captured in a consolidated report."
+              }
+            ]
+          },
+          {
+            "id": "wp4-a44",
+            "code": "A4.4",
+            "label": "Trainer Competency Profile",
+            "title": "European Drone Trainer Competency Profile",
+            "tags": [
+              {
+                "label": "Geplant",
+                "variant": "orange"
+              },
+              {
+                "label": "April – Juli 2027"
+              }
+            ],
+            "summary": "Drawing on the train-the-trainer and delivery experience, the consortium will define the competences a drone trainer in the construction sector needs. The profile will be published as a factsheet to help VET providers across Europe build their own drone training capacity.",
+            "findings": [
+              {
+                "title": "European Reference",
+                "description": "A shared definition of what a construction drone trainer should know and be able to do."
+              },
+              {
+                "title": "Open Factsheet",
+                "description": "A concise, practical summary for VET providers, trainers and policymakers."
+              },
+              {
+                "title": "Lasting Capacity",
+                "description": "Supports trainer recruitment and upskilling beyond the project's lifetime."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wp5",
+        "title": "WP5 – Industriekooperation & langfristige Nachhaltigkeit",
+        "tags": [
+          {
+            "label": "Laufend",
+            "variant": "orange"
+          },
+          {
+            "label": "WP5"
+          },
+          {
+            "label": "Leitung: PEDMEDE"
+          },
+          {
+            "label": "Dezember 2025 – November 2027"
+          }
+        ],
+        "summary": "WP5 makes sure Drone4Build reaches the construction sector and lasts beyond the project. It covers the project's identity and communication channels, round-table discussions, hackathons and dissemination events with construction companies, manufacturers, policymakers and associations, and partnerships that keep the training in use after 2027.",
+        "tabs": [
+          {
+            "id": "wp5-dissemination",
+            "code": "01",
+            "label": "Dissemination & Sustainability",
+            "title": "Dissemination & Long-Term Strategy",
+            "tags": [
+              {
+                "label": "Ongoing",
+                "variant": "orange"
+              },
+              {
+                "label": "Lead: PEDMEDE"
+              },
+              {
+                "label": "December 2025 – November 2027"
+              }
+            ],
+            "summary": "From the start of the project, partners share results through a common visual identity, this website and social media, reaching construction professionals, VET providers and policymakers in all partner countries. A long-term sustainability plan sets out how the curriculum, platform and materials will stay available and in use after the project ends.",
+            "findings": [
+              {
+                "title": "Project Identity",
+                "description": "Logo, design and banners used consistently by all partners."
+              },
+              {
+                "title": "Communication Channels",
+                "description": "Project website plus Instagram and LinkedIn profiles."
+              },
+              {
+                "title": "Sustainability Plan",
+                "description": "A roadmap for keeping Drone4Build's results accessible beyond 2027."
+              }
+            ]
+          },
+          {
+            "id": "wp5-roundtables",
+            "code": "02",
+            "label": "Roundtables & Hackathons",
+            "title": "Industry Roundtables & Hackathons",
+            "tags": [
+              {
+                "label": "Planned",
+                "variant": "orange"
+              },
+              {
+                "label": "Lead: PEDMEDE"
+              },
+              {
+                "label": "April – November 2027"
+              }
+            ],
+            "summary": "Construction experts, large companies and SMEs come together in national roundtables to discuss the project's results and the place of drone training in the sector. Hackathons held alongside construction exhibitions or skills alliances challenge participants to apply drones to real renovation and retrofitting problems.",
+            "findings": [
+              {
+                "title": "Two Roundtables per Country",
+                "description": "Networking events that raise the visibility of the training among employers."
+              },
+              {
+                "title": "One Hackathon per Country",
+                "description": "Hands-on challenges on drones for renovation and retrofitting."
+              },
+              {
+                "title": "Shared Insights",
+                "description": "Outcomes published in roundtable and hackathon reports."
+              }
+            ]
+          },
+          {
+            "id": "wp5-partnerships",
+            "code": "03",
+            "label": "Industry Partnerships",
+            "title": "Industry Partnerships & Multiplier Events",
+            "tags": [
+              {
+                "label": "Planned",
+                "variant": "orange"
+              },
+              {
+                "label": "Lead: PEDMEDE"
+              },
+              {
+                "label": "April – November 2027"
+              }
+            ],
+            "summary": "Collaboration agreements with SMEs and construction companies keep the training relevant and allow it to scale beyond the project. In the final months, multiplier events in the partner countries present the complete Drone4Build results to the sector, followed by the closing partner meeting in Italy.",
+            "findings": [
+              {
+                "title": "Collaboration Agreements",
+                "description": "Signed with construction stakeholders to secure real-world uptake."
+              },
+              {
+                "title": "Multiplier Events",
+                "description": "Final results showcased to industry, VET and policy audiences in autumn 2027."
+              },
+              {
+                "title": "Beyond 2027",
+                "description": "Partners integrate the curriculum and platform into their own training offers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "timeline": {
-      "title": "Project Timeline",
+      "title": "Projektzeitplan",
       "events": [
         {
           "date": "September 2025",
-          "label": "Informal meetup and get-to-know each other call before the Project start",
+          "label": "Informelles Treffen und Kennenlerngespräch vor Projektbeginn",
           "completed": true
         },
         {
           "date": "December 2025",
-          "label": "Project and work package 1 & 2 start",
+          "label": "Projekt sowie Arbeitspaket 1 und 2 beginnen",
           "completed": true
         },
         {
           "date": "February 2026",
-          "label": "Kick-off meeting in Berlin",
+          "label": "Auftakttreffen in Berlin",
           "completed": true
         },
         {
           "date": "March 2026",
-          "label": "R2.1 strategic report published",
+          "label": "Veröffentlichung des strategischen Berichts R2.1",
           "completed": true
         },
         {
           "date": "May 2026",
-          "label": "A2.2 stakeholder workshops completed in all five partner countries",
+          "label": "A2.2-Stakeholder-Workshops in allen fünf Partnerländern abgeschlossen",
           "completed": true
         },
         {
           "date": "July 2026",
-          "label": "WP2 closure and WP3 curriculum development begins",
+          "label": "WP2 wird abgeschlossen und die WP3-Lehrplanentwicklung beginnt",
           "completed": true
         },
         {
           "date": "September 2026",
-          "label": "In-person consortium meeting in Madrid",
+          "label": "Präsenztreffen des Konsortiums in Madrid",
           "completed": true
         },
         {
           "date": "October 2026",
-          "label": "WP3 module peer reviews and national validation roundtables with industry experts across all five partner countries",
+          "label": "Peer-Reviews der WP3-Module und nationale Validierungsrunden mit Branchenexperten in allen fünf Partnerländern",
           "completed": true
         },
         {
           "date": "December 2026",
-          "label": "Final module refinements, translations, and deployment on the training platform",
+          "label": "Letzte Überarbeitungen und Übersetzungen der Module sowie Veröffentlichung auf der Schulungsplattform",
           "completed": true
         },
         {
           "date": "February 2027",
-          "label": "Train-the-Trainer workshop and TPM 3 in Athens"
+          "label": "Train-the-Trainer-Workshop und TPM 3 in Athen"
         },
         {
           "date": "November 2027",
-          "label": "Project completion"
+          "label": "Projektabschluss"
         }
       ]
     }
