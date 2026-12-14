@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { Download, FileText } from "lucide-react";
 import { trackClick } from "@/lib/ga";
 import {
@@ -20,61 +21,79 @@ import {
   TabsTrigger,
 } from "@/components/ui/tabs";
 
-type NewsletterIssue = {
-  code: string;
-  label: string;
-};
-
-type NewsletterFirstIssue = {
-  badge: string;
-  coverAlt: string;
-  coverSrc: string;
-  date: string;
-  description: string;
-  downloadHref: string;
-  downloadFilename: string;
-  downloadLabel: string;
-  highlights: {
-    lead: string;
-    rest: string;
-  }[];
-  title: string;
-};
-
-type NewsletterComingSoon = {
-  description: string;
-  followHref: string;
-  followLabel: string;
-  highlights: {
-    lead: string;
-    rest: string;
-  }[];
-  issueLabel: string;
-  previewLabel: string;
-  signupHref: string;
-  signupLabel: string;
-  title: string;
-};
-
-type NewsNewsletterSectionProps = {
-  comingSoon: NewsletterComingSoon;
-  description: string;
-  firstIssue: NewsletterFirstIssue;
-  issues: {
-    first: NewsletterIssue;
-    second: NewsletterIssue;
-  };
-  title: string;
-};
-
-export default function NewsNewsletterSection({
-  comingSoon,
-  description,
-  firstIssue,
-  issues,
-  title,
-}: NewsNewsletterSectionProps) {
+export default function NewsNewsletterSection() {
+  const t = useTranslations("newsPage.newsletter");
   const [activeTab, setActiveTab] = useState("first");
+
+  const issues = {
+    first: {
+      code: t("issues.first.code"),
+      label: t("issues.first.label"),
+    },
+    second: {
+      code: t("issues.second.code"),
+      label: t("issues.second.label"),
+    },
+  };
+  const comingSoon = {
+    description: t("comingSoon.description"),
+    followHref: "https://www.linkedin.com/company/drone4build/",
+    followLabel: t("comingSoon.followLabel"),
+    highlights: [
+      {
+        lead: t("comingSoon.highlights.validation.lead"),
+        rest: t("comingSoon.highlights.validation.rest"),
+      },
+      {
+        lead: t("comingSoon.highlights.platform.lead"),
+        rest: t("comingSoon.highlights.platform.rest"),
+      },
+      {
+        lead: t("comingSoon.highlights.pilot.lead"),
+        rest: t("comingSoon.highlights.pilot.rest"),
+      },
+      {
+        lead: t("comingSoon.highlights.events.lead"),
+        rest: t("comingSoon.highlights.events.rest"),
+      },
+    ],
+    issueLabel: t("comingSoon.issueLabel"),
+    previewLabel: t("comingSoon.previewLabel"),
+    signupHref: "https://forms.gle/Wo59Hk4QX3RJryyC7",
+    signupLabel: t("comingSoon.signupLabel"),
+    title: t("comingSoon.title"),
+  };
+  const firstIssue = {
+    badge: t("firstIssue.badge"),
+    coverAlt: t("firstIssue.coverAlt"),
+    coverSrc: "/newsletters/drone4build-newsletter-01-cover.jpg",
+    date: t("firstIssue.date"),
+    description: t("firstIssue.description"),
+    downloadFilename: "Drone4Build-Newsletter-01-Oct-2026.pdf",
+    downloadHref: "/newsletters/drone4build-newsletter-01.pdf",
+    downloadLabel: t("firstIssue.downloadLabel"),
+    highlights: [
+      {
+        lead: t("firstIssue.highlights.kickoff.lead"),
+        rest: t("firstIssue.highlights.kickoff.rest"),
+      },
+      {
+        lead: t("firstIssue.highlights.wp2.lead"),
+        rest: t("firstIssue.highlights.wp2.rest"),
+      },
+      {
+        lead: t("firstIssue.highlights.madrid.lead"),
+        rest: t("firstIssue.highlights.madrid.rest"),
+      },
+      {
+        lead: t("firstIssue.highlights.wp3.lead"),
+        rest: t("firstIssue.highlights.wp3.rest"),
+      },
+    ],
+    title: t("firstIssue.title"),
+  };
+  const title = t("title");
+  const description = t("description");
 
   return (
     <ScrollRevealSection className="bg-slate-50">
