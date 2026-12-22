@@ -11,10 +11,10 @@ export default async function Page() {
         <p className="text-[var(--text-muted)] mb-8">{t("description")}</p>
 
         <a
-          href="mailto:info@abstract-technology.de"
+          href="mailto:hello@abstract-technology.de"
           className="text-lg underline text-[var(--brand-blue)]"
         >
-          info@abstract-technology.de
+          hello@abstract-technology.de
         </a>
       </div>
     </main>
