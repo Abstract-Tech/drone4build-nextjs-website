@@ -5,13 +5,6 @@ type ProjectHeroSectionProps = {
   hero: ProjectPageMessages["hero"];
 };
 
-export default function ProjectHeroSection({
-  hero,
-}: ProjectHeroSectionProps) {
-  return (
-    <HeroSection
-      title={hero.heading}
-      description={hero.subheading}
-    />
-  );
+export default function ProjectHeroSection({ hero }: ProjectHeroSectionProps) {
+  return <HeroSection title={hero.heading} description={hero.subheading} />;
 }

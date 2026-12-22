@@ -34,7 +34,10 @@ type CookiesPolicyMessages = {
   keyCookies: {
     title: string;
     intro: string;
-    headers: Record<"name" | "type" | "provider" | "purpose" | "expiry", string>;
+    headers: Record<
+      "name" | "type" | "provider" | "purpose" | "expiry",
+      string
+    >;
     rows: CookieRow[];
   };
   choices: {
@@ -71,9 +74,7 @@ export default async function CookiesPolicyPage() {
 
   return (
     <article className="mx-auto max-w-4xl rounded-2xl bg-white p-8 shadow-soft text-[var(--brand-blue)]">
-      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">
-        {policy.title}
-      </h1>
+      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">{policy.title}</h1>
       <p className="mb-4 font-semibold">{policy.lastUpdated}</p>
       {policy.intro.map((paragraph) => (
         <p key={paragraph} className="mb-4">
@@ -103,11 +104,21 @@ export default async function CookiesPolicyPage() {
         <table className="w-full min-w-[720px] text-left border border-gray-300">
           <thead className="bg-gray-100">
             <tr>
-              <th className="border px-3 py-2">{policy.keyCookies.headers.name}</th>
-              <th className="border px-3 py-2">{policy.keyCookies.headers.type}</th>
-              <th className="border px-3 py-2">{policy.keyCookies.headers.provider}</th>
-              <th className="border px-3 py-2">{policy.keyCookies.headers.purpose}</th>
-              <th className="border px-3 py-2">{policy.keyCookies.headers.expiry}</th>
+              <th className="border px-3 py-2">
+                {policy.keyCookies.headers.name}
+              </th>
+              <th className="border px-3 py-2">
+                {policy.keyCookies.headers.type}
+              </th>
+              <th className="border px-3 py-2">
+                {policy.keyCookies.headers.provider}
+              </th>
+              <th className="border px-3 py-2">
+                {policy.keyCookies.headers.purpose}
+              </th>
+              <th className="border px-3 py-2">
+                {policy.keyCookies.headers.expiry}
+              </th>
             </tr>
           </thead>
           <tbody>

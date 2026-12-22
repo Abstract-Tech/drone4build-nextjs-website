@@ -9,8 +9,7 @@ type LinkedTextReplacement = {
   className?: string;
 };
 
-const defaultLinkClass =
-  "font-semibold text-[var(--brand-orange)] underline";
+const defaultLinkClass = "font-semibold text-[var(--brand-orange)] underline";
 
 function renderLink(
   replacement: LinkedTextReplacement,

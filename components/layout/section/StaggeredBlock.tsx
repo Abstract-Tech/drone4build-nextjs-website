@@ -1,11 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import {
-  motion,
-  type HTMLMotionProps,
-  type Variants,
-} from "framer-motion";
+import { motion, type HTMLMotionProps, type Variants } from "framer-motion";
 
 type MotionElement = keyof typeof motion;
 

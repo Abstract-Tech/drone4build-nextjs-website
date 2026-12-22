@@ -12,9 +12,7 @@ export default async function Page() {
     <main className="drone-page min-h-screen">
       <PartnersHeroSection hero={partners.hero} />
       <PartnersConsortiumSection consortium={partners.consortium} />
-      <PartnersCollaborationSection
-        collaboration={partners.collaboration}
-      />
+      <PartnersCollaborationSection collaboration={partners.collaboration} />
     </main>
   );
 }

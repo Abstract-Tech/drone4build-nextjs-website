@@ -26,9 +26,7 @@ export default function PartnersConsortiumSection({
           <PartnerProfileCard
             key={partner.name}
             className={
-              partner.isCoordinator
-                ? "border-(--brand-orange)"
-                : undefined
+              partner.isCoordinator ? "border-(--brand-orange)" : undefined
             }
             {...partner}
           />

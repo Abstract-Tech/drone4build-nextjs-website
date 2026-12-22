@@ -5,9 +5,7 @@ type ResultsHeroSectionProps = {
   hero: ResultsPageMessages["hero"];
 };
 
-export default function ResultsHeroSection({
-  hero,
-}: ResultsHeroSectionProps) {
+export default function ResultsHeroSection({ hero }: ResultsHeroSectionProps) {
   return (
     <HeroSection
       eyebrow={hero.eyebrow}

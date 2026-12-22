@@ -4,10 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
-import {
-  ScrollRevealSection,
-  SectionTitle,
-} from "@/components/layout/section";
+import { ScrollRevealSection, SectionTitle } from "@/components/layout/section";
 
 const InspireSection: React.FC = () => {
   const t = useTranslations("inspire");

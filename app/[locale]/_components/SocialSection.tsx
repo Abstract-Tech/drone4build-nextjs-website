@@ -3,10 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { trackClick } from "@/lib/ga";
 import { useTranslations } from "next-intl";
-import {
-  SectionSubtitle,
-  SectionTitle,
-} from "@/components/layout/section";
+import { SectionSubtitle, SectionTitle } from "@/components/layout/section";
 
 const SocialSection: React.FC = () => {
   const t = useTranslations("social");
@@ -83,9 +80,7 @@ const SocialSection: React.FC = () => {
               data-elfsight-app-lazy
             />
           ) : (
-            <div className="text-sm text-(--text-muted)">
-              {t("loading")}
-            </div>
+            <div className="text-sm text-(--text-muted)">{t("loading")}</div>
           )}
         </div>
       </div>

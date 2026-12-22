@@ -11,16 +11,8 @@ import {
   SectionTitle,
 } from "@/components/layout/section";
 import Link from "@/components/ui/link";
-import {
-  Tabs,
-  TabsContent,
-  TabsList,
-  TabsTrigger,
-} from "@/components/ui/tabs";
-import {
-  type WorkPackage,
-  type WorkPackagePanel,
-} from "./resultsWorkPackages";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { type WorkPackage, type WorkPackagePanel } from "./resultsWorkPackages";
 
 function WorkPackagePanel({ panel }: { panel: WorkPackagePanel }) {
   const isExternal = panel.cta?.href.startsWith("http");
@@ -88,11 +80,7 @@ function WorkPackageTabs({ workPackage }: { workPackage: WorkPackage }) {
   const [activeTab, setActiveTab] = useState(workPackage.tabs[0]?.id ?? "");
 
   return (
-    <Tabs
-      value={activeTab}
-      onValueChange={setActiveTab}
-      className="mt-8"
-    >
+    <Tabs value={activeTab} onValueChange={setActiveTab} className="mt-8">
       <TabsList
         aria-label={`${workPackage.title} sections`}
         className="w-full justify-start gap-6 rounded-none border-x-0 border-t-0 border-b border-slate-200 bg-transparent p-0"
@@ -114,9 +102,7 @@ function WorkPackageTabs({ workPackage }: { workPackage: WorkPackage }) {
             <span className="text-xl leading-none text-(--brand-orange)">
               {tab.code}
             </span>
-            <span className="text-xs uppercase tracking-wide">
-              {tab.label}
-            </span>
+            <span className="text-xs uppercase tracking-wide">{tab.label}</span>
           </TabsTrigger>
         ))}
       </TabsList>

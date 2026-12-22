@@ -126,10 +126,7 @@ const Footer: React.FC = () => {
           {t("rights", { year })}
         </motion.p>
 
-        <motion.nav
-          className="mt-6 text-center"
-          variants={blockVariants}
-        >
+        <motion.nav className="mt-6 text-center" variants={blockVariants}>
           <ul className="flex flex-wrap justify-center gap-4">
             <li>
               <Link

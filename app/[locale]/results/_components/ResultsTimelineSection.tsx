@@ -1,7 +1,4 @@
-import {
-  ScrollRevealSection,
-  SectionTitle,
-} from "@/components/layout/section";
+import { ScrollRevealSection, SectionTitle } from "@/components/layout/section";
 import type { ResultsPageMessages } from "./types";
 
 type ResultsTimelineSectionProps = {

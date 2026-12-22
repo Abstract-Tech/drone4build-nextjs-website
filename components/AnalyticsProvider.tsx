@@ -3,9 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-import CookieConsent, {
-  getCookieConsentValue,
-} from "react-cookie-consent";
+import CookieConsent, { getCookieConsentValue } from "react-cookie-consent";
 import { initGA, trackPageView } from "@/lib/ga";
 
 export default function AnalyticsProvider() {
@@ -16,8 +14,7 @@ export default function AnalyticsProvider() {
 
   // Initialize GA **only after consent**
   useEffect(() => {
-    const consent =
-      getCookieConsentValue("user_ga_consent") === "true";
+    const consent = getCookieConsentValue("user_ga_consent") === "true";
     if (consent && !gaInitialized) {
       // defer setState to next tick
       setTimeout(() => {
@@ -30,8 +27,7 @@ export default function AnalyticsProvider() {
   // Track SPA pageviews after consent
   useEffect(() => {
     if (!gaInitialized) return;
-    const url =
-      pathname + (searchParams?.toString() ? `?${searchParams}` : "");
+    const url = pathname + (searchParams?.toString() ? `?${searchParams}` : "");
     trackPageView(url);
   }, [pathname, searchParams, gaInitialized]);
 
@@ -48,8 +44,7 @@ export default function AnalyticsProvider() {
           initGA();
           setGaInitialized(true);
           trackPageView(
-            pathname +
-              (searchParams?.toString() ? `?${searchParams}` : ""),
+            pathname + (searchParams?.toString() ? `?${searchParams}` : ""),
           );
         }}
         onDecline={() => {

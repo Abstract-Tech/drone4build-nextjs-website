@@ -58,19 +58,9 @@ function ContentCard({
       animated={animated}
       className={cn("flex flex-col px-5 pb-4 pt-4", className)}
     >
-      <div
-        className={cn(
-          "mb-3 flex items-center gap-3",
-          titleRowClassName,
-        )}
-      >
+      <div className={cn("mb-3 flex items-center gap-3", titleRowClassName)}>
         {resolvedIcon}
-        <h3
-          className={cn(
-            "text-2xl text-(--brand-orange)",
-            titleClassName,
-          )}
-        >
+        <h3 className={cn("text-2xl text-(--brand-orange)", titleClassName)}>
           {title}
         </h3>
       </div>

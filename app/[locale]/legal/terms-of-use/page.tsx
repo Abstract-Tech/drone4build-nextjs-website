@@ -23,9 +23,7 @@ export default async function TermsOfUsePage() {
 
   return (
     <article className="mx-auto max-w-4xl rounded-2xl bg-white p-8 shadow-soft text-[var(--brand-blue)]">
-      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">
-        {terms.title}
-      </h1>
+      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">{terms.title}</h1>
 
       {terms.intro.map((paragraph) => (
         <p key={paragraph} className="mb-4">
