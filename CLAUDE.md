@@ -62,7 +62,7 @@ Page-specific components sit in that route's `_components/`; shared ones in `com
 
 ### Styling
 
-Tailwind v4. The only stylesheet loaded is `app/globals.css`, which holds the brand CSS variables (`--brand-blue`, `--brand-orange`, ...) and fonts. `tailwind.config.js`, `app/globals.scss` and `styles/globals.css` are not loaded.
+Tailwind v4. The only stylesheet loaded is `app/globals.css`, which holds the brand CSS variables (`--brand-blue`, `--brand-orange`, ...) and fonts.
 
 ### Analytics
 

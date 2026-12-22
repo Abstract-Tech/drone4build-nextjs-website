@@ -635,7 +635,7 @@
           },
           {
             "kind": "paragraph",
-            "text": "Bei Ihrem ersten Besuch wird Ihnen ein Cookie-Einwilligungsbanner angezeigt. Nicht wesentliche Cookies (wie Analyse-Cookies) sind standardmäßig deaktiviert, bis Sie sie akzeptieren. Sie können Ihre Einstellungen jederzeit über den Link „Cookies verwalten\" oder durch Löschen der Cookies in Ihrem Browser ändern."
+            "text": "Bei Ihrem ersten Besuch wird Ihnen ein Cookie-Einwilligungsbanner angezeigt. Nicht wesentliche Cookies (wie Analyse-Cookies) sind standardmäßig deaktiviert, bis Sie sie akzeptieren. Sie können Ihre Einstellungen jederzeit über den Link „Einstellungen verwalten\" oder durch Löschen der Cookies in Ihrem Browser ändern."
           },
           {
             "kind": "subheading",
@@ -2102,5 +2102,17 @@
     "title": "Seite nicht gefunden",
     "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
     "home": "Zur Startseite"
+  },
+  "pageDescriptions": {
+    "contact": "Kontaktieren Sie das Drone4Build-Team zu Drohnenschulungen für Bau und Gebäudesanierung.",
+    "partners": "Lernen Sie die europäischen Partner von Drone4Build und ihre Zusammenarbeit kennen.",
+    "results": "Berichte, Rahmenwerke und Schulungsmaterialien aus dem Projekt Drone4Build.",
+    "project": "Ziele, Arbeitspakete und Prioritäten des Erasmus+-Projekts Drone4Build.",
+    "news": "Neuigkeiten und Newsletter aus dem Projekt Drone4Build.",
+    "privacyPolicy": "Wie die Drone4Build-Website Ihre personenbezogenen Daten erhebt, nutzt und schützt.",
+    "cookiesPolicy": "Welche Cookies die Drone4Build-Website verwendet und wie Sie diese steuern können.",
+    "legalNotice": "Rechtliche Angaben und Impressum der Drone4Build-Website.",
+    "termsOfUse": "Die Bedingungen für die Nutzung der Drone4Build-Website.",
+    "socialMediaDisclaimer": "Wie Drone4Build soziale Medien nutzt und was auf diesen Plattformen gilt."
   }
 }

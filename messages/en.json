@@ -635,7 +635,7 @@
           },
           {
             "kind": "paragraph",
-            "text": "When you first visit our site, you will be presented with a cookie consent banner. Non-essential cookies (like analytics) are disabled until you accept them. You can choose to accept or refuse analytics cookies. If at any time you change your mind, you can update your preferences by using the \"Manage Cookies\" link on our site or by clearing cookies in your browser and revisiting the site."
+            "text": "When you first visit our site, you will be presented with a cookie consent banner. Non-essential cookies (like analytics) are disabled until you accept them. You can choose to accept or refuse analytics cookies. If at any time you change your mind, you can update your preferences by using the \"Manage Preferences\" link on our site or by clearing cookies in your browser and revisiting the site."
           },
           {
             "kind": "subheading",
@@ -2102,5 +2102,17 @@
     "title": "Page not found",
     "description": "The page you are looking for does not exist or has moved.",
     "home": "Back to home"
+  },
+  "pageDescriptions": {
+    "contact": "Get in touch with the Drone4Build team about drone training for construction and building renovation.",
+    "partners": "Meet the European partners behind Drone4Build and how they work together.",
+    "results": "Reports, frameworks and training resources produced by the Drone4Build project.",
+    "project": "Goals, work packages and priorities of the Drone4Build Erasmus+ project.",
+    "news": "News and newsletters from the Drone4Build project.",
+    "privacyPolicy": "How the Drone4Build website collects, uses and protects your personal data.",
+    "cookiesPolicy": "Which cookies the Drone4Build website uses and how you can control them.",
+    "legalNotice": "Legal information and imprint of the Drone4Build website.",
+    "termsOfUse": "The terms that apply when you use the Drone4Build website.",
+    "socialMediaDisclaimer": "How Drone4Build uses social media and what applies on those platforms."
   }
 }

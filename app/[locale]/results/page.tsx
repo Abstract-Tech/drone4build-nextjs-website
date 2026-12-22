@@ -5,7 +5,7 @@ import ResultsWorkPackagesSection from "./_components/ResultsWorkPackagesSection
 import type { ResultsPageMessages } from "./_components/types";
 import { pageMetadata } from "@/lib/page-metadata";
 
-export const generateMetadata = pageMetadata("header.results");
+export const generateMetadata = pageMetadata("header.results", "results");
 
 export default async function Page() {
   const messages = await getMessages();

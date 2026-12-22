@@ -19,7 +19,10 @@ type LegalNoticeMessages = {
   sections: LegalNoticeSection[];
 };
 
-export const generateMetadata = pageMetadata("legalNoticePage.title");
+export const generateMetadata = pageMetadata(
+  "legalNoticePage.title",
+  "legalNotice",
+);
 
 export default async function LegalNoticePage() {
   const messages = await getMessages();

@@ -68,7 +68,10 @@ function TextList({ items }: { items: TitledText[] }) {
   );
 }
 
-export const generateMetadata = pageMetadata("cookiesPolicyPage.title");
+export const generateMetadata = pageMetadata(
+  "cookiesPolicyPage.title",
+  "cookiesPolicy",
+);
 
 export default async function CookiesPolicyPage() {
   const messages = await getMessages();

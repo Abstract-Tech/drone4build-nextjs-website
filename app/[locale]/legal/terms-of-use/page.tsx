@@ -18,7 +18,10 @@ type TermsMessages = {
   sections: TermsSection[];
 };
 
-export const generateMetadata = pageMetadata("termsOfUsePage.title");
+export const generateMetadata = pageMetadata(
+  "termsOfUsePage.title",
+  "termsOfUse",
+);
 
 export default async function TermsOfUsePage() {
   const messages = await getMessages();

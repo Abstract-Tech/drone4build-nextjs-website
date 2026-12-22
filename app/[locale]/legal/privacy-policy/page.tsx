@@ -19,7 +19,10 @@ type PrivacyPolicyMessages = {
   sections: PrivacyPolicySection[];
 };
 
-export const generateMetadata = pageMetadata("privacyPolicyPage.title");
+export const generateMetadata = pageMetadata(
+  "privacyPolicyPage.title",
+  "privacyPolicy",
+);
 
 export default async function PrivacyPolicyPage() {
   const messages = await getMessages();
