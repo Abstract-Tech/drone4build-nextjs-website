@@ -7,7 +7,7 @@ import ProjectWorkPackagesSection from "./_components/ProjectWorkPackagesSection
 import type { ProjectPageMessages } from "./_components/types";
 import { pageMetadata } from "@/lib/page-metadata";
 
-export const generateMetadata = pageMetadata("header.projectPage");
+export const generateMetadata = pageMetadata("header.projectPage", "project");
 
 export default async function Page() {
   const messages = await getMessages();

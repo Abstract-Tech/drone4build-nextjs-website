@@ -18,7 +18,10 @@ type SocialMediaDisclaimerMessages = {
   sections: SocialMediaDisclaimerSection[];
 };
 
-export const generateMetadata = pageMetadata("socialMediaDisclaimerPage.title");
+export const generateMetadata = pageMetadata(
+  "socialMediaDisclaimerPage.title",
+  "socialMediaDisclaimer",
+);
 
 export default async function SocialMediaDisclaimerPage() {
   const messages = await getMessages();

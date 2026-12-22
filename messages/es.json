@@ -635,7 +635,7 @@
           },
           {
             "kind": "paragraph",
-            "text": "Cuando visite nuestro sitio por primera vez, se le presentará un banner de consentimiento de cookies. Las cookies no esenciales están desactivadas por defecto hasta que las acepte. Puede actualizar sus preferencias en cualquier momento mediante el enlace \"Gestionar cookies\" o eliminando las cookies de su navegador."
+            "text": "Cuando visite nuestro sitio por primera vez, se le presentará un banner de consentimiento de cookies. Las cookies no esenciales están desactivadas por defecto hasta que las acepte. Puede actualizar sus preferencias en cualquier momento mediante el enlace \"Gestionar preferencias\" o eliminando las cookies de su navegador."
           },
           {
             "kind": "subheading",
@@ -2102,5 +2102,17 @@
     "title": "Página no encontrada",
     "description": "La página que busca no existe o se ha movido.",
     "home": "Volver al inicio"
+  },
+  "pageDescriptions": {
+    "contact": "Contacte con el equipo de Drone4Build sobre formación con drones para la construcción y la renovación de edificios.",
+    "partners": "Conozca a los socios europeos de Drone4Build y cómo colaboran.",
+    "results": "Informes, marcos y recursos formativos del proyecto Drone4Build.",
+    "project": "Objetivos, paquetes de trabajo y prioridades del proyecto Erasmus+ Drone4Build.",
+    "news": "Noticias y boletines del proyecto Drone4Build.",
+    "privacyPolicy": "Cómo el sitio web de Drone4Build recoge, utiliza y protege sus datos personales.",
+    "cookiesPolicy": "Qué cookies utiliza el sitio web de Drone4Build y cómo puede controlarlas.",
+    "legalNotice": "Información legal y datos de identificación del sitio web de Drone4Build.",
+    "termsOfUse": "Condiciones de uso del sitio web de Drone4Build.",
+    "socialMediaDisclaimer": "Cómo utiliza Drone4Build las redes sociales y qué se aplica en esas plataformas."
   }
 }

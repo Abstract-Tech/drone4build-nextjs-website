@@ -4,7 +4,7 @@ import NewsHeroSection from "./_components/NewsHeroSection";
 import NewsNewsletterSection from "./_components/NewsNewsletterSection";
 import { pageMetadata } from "@/lib/page-metadata";
 
-export const generateMetadata = pageMetadata("header.news");
+export const generateMetadata = pageMetadata("header.news", "news");
 
 export default function Page() {
   return (

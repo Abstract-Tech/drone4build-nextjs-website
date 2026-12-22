@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { pageMetadata } from "@/lib/page-metadata";
 
-export const generateMetadata = pageMetadata("header.contactUs");
+export const generateMetadata = pageMetadata("header.contactUs", "contact");
 
 export default async function Page() {
   const t = await getTranslations("contact");
