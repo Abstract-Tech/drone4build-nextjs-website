@@ -55,4 +55,4 @@ If a major bump breaks the build, lint, or types, revert just that package and l
 
 ## Deployment
 
-Static export (`out/`) hosted on GitHub Pages at <https://www.drone4build.eu>. Pushes to `main` deploy through `.github/workflows/deploy.yml`; pull requests run lint and build only (no preview deployments). The GA4 ID comes from the repository variable `NEXT_PUBLIC_GA_ID`.
+Static export (`out/`) hosted on GitHub Pages at <https://drone4build.eu>. Pushes to `main` deploy through `.github/workflows/deploy.yml`; pull requests run lint and build only (no preview deployments). The GA4 ID comes from the repository variable `NEXT_PUBLIC_GA_ID`.

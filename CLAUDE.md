@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Website of the Drone4Build project (Erasmus+), served at <https://www.drone4build.eu>. Next.js App Router, exported as static files to GitHub Pages.
+Website of the Drone4Build project (Erasmus+), served at <https://drone4build.eu>. Next.js App Router, exported as static files to GitHub Pages.
 
 ## Commands
 
