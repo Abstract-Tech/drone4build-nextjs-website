@@ -1,6 +1,7 @@
 import { getMessages, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { CONTACT_EMAIL } from "@/components/LinkedText";
+import { pageMetadata } from "@/lib/page-metadata";
 
 type TitledText = {
   title?: string;
@@ -66,6 +67,8 @@ function TextList({ items }: { items: TitledText[] }) {
     </ul>
   );
 }
+
+export const generateMetadata = pageMetadata("cookiesPolicyPage.title");
 
 export default async function CookiesPolicyPage() {
   const messages = await getMessages();

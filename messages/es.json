@@ -705,7 +705,7 @@
   },
   "cookiesPolicyPage": {
     "title": "Política de cookies",
-    "lastUpdated": "Última actualización: enero de 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "intro": [
       "Esta Política de Cookies explica cómo el proyecto Drone4Build utiliza cookies y tecnologías de seguimiento similares en el sitio web https://drone4build.eu. También describe sus opciones respecto a las cookies.",
       "Esta política está diseñada para leerse junto con nuestra Política de Privacidad que proporciona más detalles sobre nuestro procesamiento de datos. Al utilizar nuestro sitio web con las cookies habilitadas, usted consiente nuestro uso de cookies como se describe aquí. Se le habrá dado la opción de aceptar o rechazar ciertas cookies en su primera visita."
@@ -768,7 +768,7 @@
       },
       "rows": [
         {
-          "name": "cookieConsent",
+          "name": "user_ga_consent",
           "type": "Esencial",
           "provider": "drone4build.eu",
           "purpose": "Recuerda sus preferencias de consentimiento de cookies",
@@ -782,32 +782,11 @@
           "expiry": "2 años (persistente)"
         },
         {
-          "name": "_gid",
+          "name": "_ga_<ID>",
           "type": "Analítica",
           "provider": "Google (drone4build.eu)",
-          "purpose": "Se utiliza para distinguir usuarios para análisis",
-          "expiry": "24 horas (persistente)"
-        },
-        {
-          "name": "_gat or _ga_",
-          "type": "Analítica",
-          "provider": "Google (drone4build.eu)",
-          "purpose": "Se utiliza para limitar la tasa de solicitudes",
-          "expiry": "1 minuto (persistente)"
-        },
-        {
-          "name": "linkedin_oauth (example)",
-          "type": "Social de terceros",
-          "provider": "LinkedIn.com",
-          "purpose": "Se establece si nuestro sitio tiene una integración con LinkedIn, para verificar el estado de inicio de sesión o habilitar el uso compartido en redes sociales. Puede rastrear su visita para personalizar la publicidad en LinkedIn.",
-          "expiry": "Varía (terceros)"
-        },
-        {
-          "name": "YoutubeCookies (various)",
-          "type": "Medios de terceros",
-          "provider": "YouTube (google.com)",
-          "purpose": "Se establece cuando un vídeo de YouTube está integrado/se reproduce en nuestro sitio, para rastrear las visualizaciones del vídeo y las preferencias del usuario.",
-          "expiry": "Varía (terceros)"
+          "purpose": "Mantiene el estado de la sesión analítica",
+          "expiry": "2 años (persistente)"
         }
       ]
     },
@@ -816,7 +795,7 @@
       "items": [
         {
           "title": "Consentimiento en la primera visita",
-          "description": "Cuando visite nuestro sitio por primera vez, tendrá la oportunidad de aceptar o rechazar diferentes categorías de cookies (excepto las estrictamente necesarias, que están siempre activas). Registramos sus preferencias en una cookie (cookieConsent) para que en visitas posteriores el sitio recuerde sus elecciones."
+          "description": "Cuando visite nuestro sitio por primera vez, tendrá la oportunidad de aceptar o rechazar diferentes categorías de cookies (excepto las estrictamente necesarias, que están siempre activas). Registramos sus preferencias en una cookie (user_ga_consent) para que en visitas posteriores el sitio recuerde sus elecciones."
         },
         {
           "description": "Si desea cambiar su decisión, puede hacerlo en cualquier momento. Estas son las formas en que puede controlar o eliminar cookies:"
@@ -1451,7 +1430,7 @@
     }
   },
   "cookieConsent": {
-    "message": "Utilizamos cookies para mejorar su experiencia. Al continuar visitando este sitio, acepta nuestro uso de cookies.",
+    "message": "Usamos cookies analíticas para saber cómo se utiliza el sitio. Solo se instalan si usted las acepta.",
     "acceptAll": "Aceptar todo",
     "rejectAll": "Rechazar todo",
     "managePreferences": "Gestionar preferencias",
@@ -2118,5 +2097,10 @@
         }
       ]
     }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La página que busca no existe o se ha movido.",
+    "home": "Volver al inicio"
   }
 }

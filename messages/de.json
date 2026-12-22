@@ -705,7 +705,7 @@
   },
   "cookiesPolicyPage": {
     "title": "Cookie-Richtlinie",
-    "lastUpdated": "Zuletzt aktualisiert: Januar 2026",
+    "lastUpdated": "Zuletzt aktualisiert: Dezember 2026",
     "intro": [
       "Diese Cookie-Richtlinie erläutert, wie das Drone4Build-Projekt Cookies und ähnliche Tracking-Technologien auf der Webseite https://drone4build.eu verwendet. Sie beschreibt auch Ihre Wahlmöglichkeiten bezüglich Cookies.",
       "Diese Richtlinie sollte zusammen mit unserer Datenschutzrichtlinie gelesen werden, die weitere Einzelheiten zu unserer Datenverarbeitung enthält. Durch die Nutzung unserer Webseite mit aktivierten Cookies stimmen Sie unserer Verwendung von Cookies wie hier beschrieben zu. Beim ersten Besuch haben Sie die Möglichkeit, bestimmte Cookies zu akzeptieren oder abzulehnen."
@@ -768,7 +768,7 @@
       },
       "rows": [
         {
-          "name": "cookieConsent",
+          "name": "user_ga_consent",
           "type": "Wesentlich",
           "provider": "drone4build.eu",
           "purpose": "Speichert Ihre Cookie-Einwilligungspräferenzen",
@@ -782,32 +782,11 @@
           "expiry": "2 Jahre (permanent)"
         },
         {
-          "name": "_gid",
+          "name": "_ga_<ID>",
           "type": "Analyse",
           "provider": "Google (drone4build.eu)",
-          "purpose": "Wird verwendet, um Benutzer für Analysen zu unterscheiden",
-          "expiry": "24 Stunden (permanent)"
-        },
-        {
-          "name": "_gat or _ga_",
-          "type": "Analyse",
-          "provider": "Google (drone4build.eu)",
-          "purpose": "Wird zur Drosselung der Anfragerate verwendet",
-          "expiry": "1 Minute (permanent)"
-        },
-        {
-          "name": "linkedin_oauth (example)",
-          "type": "Soziales Netzwerk Drittanbieter",
-          "provider": "LinkedIn.com",
-          "purpose": "Wird gesetzt, wenn unsere Seite eine LinkedIn-Integration hat, um den Anmeldestatus zu prüfen oder Social-Sharing zu ermöglichen. Kann Ihren Besuch verfolgen, um Werbung auf LinkedIn anzupassen.",
-          "expiry": "Variiert (Drittanbieter)"
-        },
-        {
-          "name": "YoutubeCookies (various)",
-          "type": "Medien Drittanbieter",
-          "provider": "YouTube (google.com)",
-          "purpose": "Wird gesetzt, wenn ein YouTube-Video auf unserer Seite eingebettet/abgespielt wird, um Videoaufrufe und Nutzereinstellungen zu verfolgen.",
-          "expiry": "Variiert (Drittanbieter)"
+          "purpose": "Speichert den Status der Analysesitzung",
+          "expiry": "2 Jahre (permanent)"
         }
       ]
     },
@@ -816,7 +795,7 @@
       "items": [
         {
           "title": "Einwilligung beim ersten Besuch",
-          "description": "Beim ersten Besuch unserer Seite haben Sie die Möglichkeit, verschiedene Kategorien von Cookies zu akzeptieren oder abzulehnen (außer unbedingt erforderliche, die standardmäßig aktiv sind). Wir speichern Ihre Einstellungen in einem Cookie (cookieConsent), damit die Seite bei Folgebesuchen Ihre Auswahl berücksichtigt."
+          "description": "Beim ersten Besuch unserer Seite haben Sie die Möglichkeit, verschiedene Kategorien von Cookies zu akzeptieren oder abzulehnen (außer unbedingt erforderliche, die standardmäßig aktiv sind). Wir speichern Ihre Einstellungen in einem Cookie (user_ga_consent), damit die Seite bei Folgebesuchen Ihre Auswahl berücksichtigt."
         },
         {
           "description": "Wenn Sie Ihre Entscheidung ändern möchten, können Sie dies jederzeit tun. Hier sind Möglichkeiten, wie Sie Cookies kontrollieren oder löschen können:"
@@ -1451,7 +1430,7 @@
     }
   },
   "cookieConsent": {
-    "message": "Wir verwenden Cookies, um Ihr Erlebnis zu verbessern. Durch die weitere Nutzung dieser Website stimmen Sie unserer Verwendung von Cookies zu.",
+    "message": "Wir verwenden Analyse-Cookies, um zu verstehen, wie die Website genutzt wird. Sie werden nur gesetzt, wenn Sie zustimmen.",
     "acceptAll": "Alle akzeptieren",
     "rejectAll": "Alle ablehnen",
     "managePreferences": "Einstellungen verwalten",
@@ -2118,5 +2097,10 @@
         }
       ]
     }
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite"
   }
 }

@@ -24,7 +24,7 @@ pnpm typecheck
 
 - There are no tests. Verify changes with `pnpm check`, `pnpm build` and a look in the browser.
 - `pnpm build` skips type validation (`typescript.ignoreBuildErrors`), so only `pnpm typecheck` catches type errors.
-- `pnpm start` does not apply to a static export. To check the built site, serve `out/` with any static file server.
+- To check the built site, serve `out/` with any static file server.
 - A new dependency with an install script must be listed under `allowBuilds` in `pnpm-workspace.yaml`, or `pnpm install` fails.
 
 ## Architecture
@@ -38,9 +38,11 @@ pnpm typecheck
 There is deliberately no `app/layout.tsx`.
 
 - `app/[locale]/layout.tsx` is the real root layout: `<html>`, theme provider, `next-intl` provider, header, footer, analytics, `generateStaticParams` over all locales.
-- `app/(root)/` only handles `/`, with a meta refresh to `/en/`.
+- `app/(root)/` only holds redirects: `/` and unprefixed paths go to `/en/...`.
 
-URLs without a locale prefix are 404.
+URLs without a locale prefix redirect through one-line pages in `app/(root)/`. A new public page needs an entry in `SITE_PAGES` (`lib/site.ts`, feeds the sitemap) and such a redirect.
+
+`app/global-not-found.tsx` becomes `404.html` (English only); `app/[locale]/not-found.tsx` covers `notFound()` inside a locale.
 
 ### i18n
 

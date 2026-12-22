@@ -1,5 +1,6 @@
 import { getMessages } from "next-intl/server";
 import { renderLinkedText } from "@/components/LinkedText";
+import { pageMetadata } from "@/lib/page-metadata";
 
 type TermsItem = {
   title?: string;
@@ -16,6 +17,8 @@ type TermsMessages = {
   intro: string[];
   sections: TermsSection[];
 };
+
+export const generateMetadata = pageMetadata("termsOfUsePage.title");
 
 export default async function TermsOfUsePage() {
   const messages = await getMessages();

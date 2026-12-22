@@ -1,6 +1,7 @@
 // src/components/drone/Footer.tsx
 "use client";
 
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 import React from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
@@ -167,6 +168,9 @@ const Footer: React.FC = () => {
               >
                 {t("links.socialMediaDisclaimer")}
               </Link>
+            </li>
+            <li>
+              <CookieSettingsButton />
             </li>
           </ul>
         </motion.nav>

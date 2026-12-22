@@ -7,6 +7,8 @@ const nextConfig = {
   output: "export",
   // GitHub Pages serves /en/ from en/index.html
   trailingSlash: true,
+  // no single root layout, so the 404 page brings its own
+  experimental: { globalNotFound: true },
   typescript: {
     ignoreBuildErrors: true,
   },

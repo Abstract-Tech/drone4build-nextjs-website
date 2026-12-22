@@ -1,5 +1,6 @@
 import { getMessages } from "next-intl/server";
 import { renderLinkedText } from "@/components/LinkedText";
+import { pageMetadata } from "@/lib/page-metadata";
 
 type SummaryBlock = {
   title: string;
@@ -17,6 +18,8 @@ type LegalNoticeMessages = {
   summaryBlocks: SummaryBlock[];
   sections: LegalNoticeSection[];
 };
+
+export const generateMetadata = pageMetadata("legalNoticePage.title");
 
 export default async function LegalNoticePage() {
   const messages = await getMessages();

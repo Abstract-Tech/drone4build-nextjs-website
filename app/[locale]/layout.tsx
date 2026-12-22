@@ -8,10 +8,10 @@ import AnalyticsProvider from "@/components/AnalyticsProvider";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/site";
 import { ThemeProvider } from "next-themes";
 import "../globals.css";
 
-const siteUrl = "https://drone4build.eu";
 const socialImage = "/drone4build-social-card.png";
 
 export function generateStaticParams() {
@@ -32,11 +32,11 @@ export async function generateMetadata({
   const imageAlt = t("imageAlt");
 
   return {
-    metadataBase: new URL(siteUrl),
-    title: siteTitle,
+    metadataBase: new URL(SITE_URL),
+    title: { default: siteTitle, template: "Drone4Build | %s" },
     description: siteDescription,
     applicationName: siteName,
-    authors: [{ name: siteName, url: siteUrl }],
+    authors: [{ name: siteName, url: SITE_URL }],
     creator: siteName,
     publisher: siteName,
     category: "education",
@@ -55,8 +55,6 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       siteName,
-      title: siteTitle,
-      description: siteDescription,
       images: [
         {
           url: socialImage,
@@ -68,8 +66,6 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: siteTitle,
-      description: siteDescription,
       images: [{ url: socialImage, alt: imageAlt }],
     },
     robots: {
