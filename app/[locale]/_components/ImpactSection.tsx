@@ -3,10 +3,7 @@
 
 import React from "react";
 import { useTranslations } from "next-intl";
-import {
-  AccentBarCard,
-  AccentBarCardContentText,
-} from "@/components/ui/card";
+import { AccentBarCard, AccentBarCardContentText } from "@/components/ui/card";
 import {
   ScrollRevealSection,
   SectionSubtitle,

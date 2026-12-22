@@ -3,6 +3,9 @@ import PartnersCollaborationSection from "./_components/PartnersCollaborationSec
 import PartnersConsortiumSection from "./_components/PartnersConsortiumSection";
 import PartnersHeroSection from "./_components/PartnersHeroSection";
 import type { PartnersPageMessages } from "./_components/types";
+import { pageMetadata } from "@/lib/page-metadata";
+
+export const generateMetadata = pageMetadata("header.partners");
 
 export default async function Page() {
   const messages = await getMessages();
@@ -12,9 +15,7 @@ export default async function Page() {
     <main className="drone-page min-h-screen">
       <PartnersHeroSection hero={partners.hero} />
       <PartnersConsortiumSection consortium={partners.consortium} />
-      <PartnersCollaborationSection
-        collaboration={partners.collaboration}
-      />
+      <PartnersCollaborationSection collaboration={partners.collaboration} />
     </main>
   );
 }

@@ -13,10 +13,9 @@ export default function Page() {
         </h1>
 
         <p className="text-lg leading-relaxed text-[var(--text-main)] mb-6">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-          Integer non velit posuere, cursus ipsum in, sodales mi.
-          Curabitur commodo dui vitae ligula tempus, ut maximus nisl
-          malesuada.
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer non
+          velit posuere, cursus ipsum in, sodales mi. Curabitur commodo dui
+          vitae ligula tempus, ut maximus nisl malesuada.
         </p>
 
         <div className="border border-[var(--border-soft)] rounded-[var(--radius-lg)] p-6 shadow-soft bg-white space-y-4">
@@ -25,17 +24,16 @@ export default function Page() {
           </h2>
 
           <p className="text-[var(--text-main)] leading-relaxed">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            Donec facilisis, mi vel suscipit malesuada, turpis lacus
-            accumsan justo, vitae vulputate sapien risus ut enim. Sed
-            in tortor sit amet risus pretium gravida.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
+            facilisis, mi vel suscipit malesuada, turpis lacus accumsan justo,
+            vitae vulputate sapien risus ut enim. Sed in tortor sit amet risus
+            pretium gravida.
           </p>
 
           <p className="text-[var(--text-main)] leading-relaxed">
-            Vestibulum ante ipsum primis in faucibus orci luctus et
-            ultrices posuere cubilia curae; Etiam ac velit in nisl
-            commodo ultricies. Quisque non magna non tortor vehicula
-            pellentesque.
+            Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+            posuere cubilia curae; Etiam ac velit in nisl commodo ultricies.
+            Quisque non magna non tortor vehicula pellentesque.
           </p>
         </div>
       </section>

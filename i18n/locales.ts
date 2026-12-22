@@ -17,7 +17,6 @@ export const LOCALE_DISPLAY: readonly LocaleDisplay[] = [
 
 export function getLocaleDisplay(locale: string): LocaleDisplay {
   return (
-    LOCALE_DISPLAY.find((item) => item.locale === locale) ??
-    LOCALE_DISPLAY[0]
+    LOCALE_DISPLAY.find((item) => item.locale === locale) ?? LOCALE_DISPLAY[0]
   );
 }

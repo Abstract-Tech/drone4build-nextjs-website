@@ -29,12 +29,7 @@ export function AccentBarCardContentText({
   return (
     <>
       {title && (
-        <p
-          className={cn(
-            "font-semibold text-(--brand-blue)",
-            titleClassName,
-          )}
-        >
+        <p className={cn("font-semibold text-(--brand-blue)", titleClassName)}>
           {title}
         </p>
       )}
@@ -84,10 +79,7 @@ export default function AccentBarCard({
         )}
       >
         <h3
-          className={cn(
-            "mb-2 text-2xl text-(--brand-orange)",
-            titleClassName,
-          )}
+          className={cn("mb-2 text-2xl text-(--brand-orange)", titleClassName)}
         >
           {title}
         </h3>

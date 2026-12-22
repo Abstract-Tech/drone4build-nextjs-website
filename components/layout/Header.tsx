@@ -25,8 +25,7 @@ const Header: React.FC = () => {
   const pathname = usePathname();
 
   const selectedLang =
-    LOCALE_DISPLAY.find((item) => item.locale === locale) ??
-    LOCALE_DISPLAY[0];
+    LOCALE_DISPLAY.find((item) => item.locale === locale) ?? LOCALE_DISPLAY[0];
   const getLanguageLabel = (localeCode: string) =>
     t(`languageNames.${localeCode}`);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -161,10 +160,7 @@ const Header: React.FC = () => {
                   aria-label={t("followLinkedin")}
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full transition hover:bg-(--brand-orange)/10"
                 >
-                  <LinkedinIcon
-                    size={24}
-                    color="var(--brand-orange)"
-                  />
+                  <LinkedinIcon size={24} color="var(--brand-orange)" />
                 </a>
                 <a
                   href="https://www.instagram.com/drone4build_euproject/"
@@ -174,10 +170,7 @@ const Header: React.FC = () => {
                   aria-label={t("followInstagram")}
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full transition hover:bg-(--brand-orange)/10"
                 >
-                  <InstagramIcon
-                    size={24}
-                    color="var(--brand-orange)"
-                  />
+                  <InstagramIcon size={24} color="var(--brand-orange)" />
                 </a>
               </div>
               {/* Language Selector */}
@@ -265,10 +258,7 @@ const Header: React.FC = () => {
                   aria-label={t("followLinkedin")}
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-(--border-soft)"
                 >
-                  <LinkedinIcon
-                    size={22}
-                    color="var(--brand-orange)"
-                  />
+                  <LinkedinIcon size={22} color="var(--brand-orange)" />
                 </a>
                 <a
                   href="https://www.instagram.com/drone4build_euproject/"
@@ -278,10 +268,7 @@ const Header: React.FC = () => {
                   aria-label={t("followInstagram")}
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-(--border-soft)"
                 >
-                  <InstagramIcon
-                    size={22}
-                    color="var(--brand-orange)"
-                  />
+                  <InstagramIcon size={22} color="var(--brand-orange)" />
                 </a>
               </div>
               <div className="pt-2">

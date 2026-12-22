@@ -1,8 +1,4 @@
-import type {
-  ComponentPropsWithoutRef,
-  ElementType,
-  ReactNode,
-} from "react";
+import type { ComponentPropsWithoutRef, ElementType, ReactNode } from "react";
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
@@ -40,10 +36,7 @@ function Link<C extends ElementType = "a">({
   const Component = component ?? "a";
 
   return (
-    <Component
-      className={cn(linkVariants({ size, className }))}
-      {...props}
-    >
+    <Component className={cn(linkVariants({ size, className }))} {...props}>
       {children}
     </Component>
   );

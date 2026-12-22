@@ -9,9 +9,7 @@ type ProjectWhySectionProps = {
   why: ProjectPageMessages["why"];
 };
 
-export default function ProjectWhySection({
-  why,
-}: ProjectWhySectionProps) {
+export default function ProjectWhySection({ why }: ProjectWhySectionProps) {
   return (
     <ScrollRevealSection>
       <SectionTitle>{why.title}</SectionTitle>

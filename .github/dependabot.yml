@@ -1,6 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: "npm" # yarn.lock (yarn v1) is covered by the npm ecosystem
+  - package-ecosystem: "npm" # pnpm-lock.yaml is covered by the npm ecosystem
     directory: "/"
     schedule:
       interval: "weekly"

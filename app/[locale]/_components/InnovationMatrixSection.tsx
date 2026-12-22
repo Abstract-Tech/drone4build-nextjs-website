@@ -4,10 +4,7 @@
 import React from "react";
 import { type Variants } from "framer-motion";
 import { useTranslations } from "next-intl";
-import {
-  SplitIconCard,
-  SplitIconCardContentText,
-} from "@/components/ui/card";
+import { SplitIconCard, SplitIconCardContentText } from "@/components/ui/card";
 import {
   ScrollRevealSection,
   SectionSubtitle,
@@ -69,9 +66,7 @@ const InnovationMatrixSection: React.FC = () => {
           iconSrc="/icon-develop.svg"
           title={t("cards.features.title")}
         >
-          <SplitIconCardContentText
-            title={t("cards.features.practical.title")}
-          >
+          <SplitIconCardContentText title={t("cards.features.practical.title")}>
             {t("cards.features.practical.description")}
           </SplitIconCardContentText>
 

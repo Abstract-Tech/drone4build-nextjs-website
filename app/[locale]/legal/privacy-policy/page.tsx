@@ -1,5 +1,6 @@
 import { getMessages } from "next-intl/server";
 import { renderLinkedText } from "@/components/LinkedText";
+import { pageMetadata } from "@/lib/page-metadata";
 
 type PrivacyPolicyItem = {
   kind: "paragraph" | "subheading" | "listItem" | "contactLine";
@@ -18,15 +19,15 @@ type PrivacyPolicyMessages = {
   sections: PrivacyPolicySection[];
 };
 
+export const generateMetadata = pageMetadata("privacyPolicyPage.title");
+
 export default async function PrivacyPolicyPage() {
   const messages = await getMessages();
   const policy = messages.privacyPolicyPage as PrivacyPolicyMessages;
 
   return (
     <article className="mx-auto max-w-4xl rounded-2xl bg-white p-8 shadow-soft text-[var(--brand-blue)]">
-      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">
-        {policy.title}
-      </h1>
+      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">{policy.title}</h1>
       <p className="mb-4 font-semibold">{policy.lastUpdated}</p>
       <p className="mb-4">{renderLinkedText(policy.intro)}</p>
 

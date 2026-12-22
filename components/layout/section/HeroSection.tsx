@@ -53,10 +53,7 @@ export default function HeroSection({
         </h1>
 
         <SectionSubtitle
-          className={cn(
-            "mt-5 max-w-3xl text-lg",
-            descriptionClassName,
-          )}
+          className={cn("mt-5 max-w-3xl text-lg", descriptionClassName)}
         >
           {description}
         </SectionSubtitle>

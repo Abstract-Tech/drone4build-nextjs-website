@@ -13,29 +13,25 @@ export default function Page() {
         </h1>
 
         <p className="text-lg leading-relaxed text-[var(--text-main)] mb-6">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-          Morbi ac magna vitae nisl pretium pulvinar. Nunc pharetra
-          sapien sed feugiat bibendum. Mauris blandit lorem in urna
-          sagittis tempus.
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi ac
+          magna vitae nisl pretium pulvinar. Nunc pharetra sapien sed feugiat
+          bibendum. Mauris blandit lorem in urna sagittis tempus.
         </p>
 
         <div className="border border-[var(--border-soft)] rounded-[var(--radius-lg)] p-6 shadow-soft bg-white space-y-4">
-          <h2 className="text-2xl text-[var(--brand-blue)]">
-            Lorem Ipsum Sit
-          </h2>
+          <h2 className="text-2xl text-[var(--brand-blue)]">Lorem Ipsum Sit</h2>
 
           <p className="text-[var(--text-main)] leading-relaxed">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            Quisque luctus, ligula non interdum tristique, odio lectus
-            feugiat augue, in aliquet eros nunc vitae nunc. Integer ac
-            libero et nibh sodales viverra.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+            luctus, ligula non interdum tristique, odio lectus feugiat augue, in
+            aliquet eros nunc vitae nunc. Integer ac libero et nibh sodales
+            viverra.
           </p>
 
           <p className="text-[var(--text-main)] leading-relaxed">
-            Nam vel justo et orci posuere pellentesque. Aliquam erat
-            volutpat. Fusce feugiat dolor in ipsum placerat, eget
-            pulvinar libero convallis. Integer molestie arcu ut ante
-            rutrum pretium.
+            Nam vel justo et orci posuere pellentesque. Aliquam erat volutpat.
+            Fusce feugiat dolor in ipsum placerat, eget pulvinar libero
+            convallis. Integer molestie arcu ut ante rutrum pretium.
           </p>
         </div>
       </section>

@@ -48,32 +48,6 @@
   },
   "contact": {
     "title": "Contattaci",
-    "form": {
-      "validation": {
-        "nameRequired": "Inserisci il tuo nome.",
-        "nameMin": "Inserisci il tuo nome.",
-        "nameMax": "Il nome è troppo lungo.",
-        "emailRequired": "Inserisci un indirizzo email valido.",
-        "emailInvalid": "Inserisci un indirizzo email valido.",
-        "emailMax": "L'indirizzo email è troppo lungo.",
-        "messageRequired": "Inserisci il tuo messaggio.",
-        "messageMin": "Inserisci il tuo messaggio.",
-        "messageMax": "Il messaggio è troppo lungo."
-      },
-      "status": {
-        "validation": "Correggi i campi evidenziati.",
-        "success": "Grazie! Il tuo messaggio è stato inviato con successo.",
-        "error": "Si è verificato un errore. Riprova più tardi.",
-        "deliveryUnavailable": "Si è verificato un errore. Riprova più tardi.",
-        "recaptchaFailed": "Verifica di sicurezza fallita. Riprova."
-      },
-      "labels": {
-        "name": "Nome",
-        "email": "Email",
-        "message": "Messaggio",
-        "submit": "Invia messaggio"
-      }
-    },
     "description": "Avete domande su Drone4Build? Inviateci un messaggio e il nostro team vi risponderà."
   },
   "connect": {
@@ -731,7 +705,7 @@
   },
   "cookiesPolicyPage": {
     "title": "Politica sui cookie",
-    "lastUpdated": "Ultimo aggiornamento: gennaio 2026",
+    "lastUpdated": "Ultimo aggiornamento: dicembre 2026",
     "intro": [
       "Questa Politica sui Cookie spiega come il progetto Drone4Build utilizza i cookie e tecnologie di tracciamento simili sul sito web https://drone4build.eu. Descrive inoltre le vostre scelte riguardo ai cookie.",
       "Questa politica è concepita per essere letta insieme alla nostra Informativa sulla Privacy. Utilizzando il nostro sito web con i cookie abilitati, acconsentite al nostro utilizzo dei cookie come qui descritto. Alla prima visita vi sarà data la possibilità di accettare o rifiutare determinati cookie."
@@ -794,7 +768,7 @@
       },
       "rows": [
         {
-          "name": "cookieConsent",
+          "name": "user_ga_consent",
           "type": "Essenziale",
           "provider": "drone4build.eu",
           "purpose": "Ricorda le vostre preferenze di consenso sui cookie",
@@ -808,32 +782,11 @@
           "expiry": "2 anni (persistente)"
         },
         {
-          "name": "_gid",
+          "name": "_ga_<ID>",
           "type": "Analitica",
           "provider": "Google (drone4build.eu)",
-          "purpose": "Utilizzato per distinguere gli utenti per le analisi",
-          "expiry": "24 ore (persistente)"
-        },
-        {
-          "name": "_gat or _ga_",
-          "type": "Analitica",
-          "provider": "Google (drone4build.eu)",
-          "purpose": "Utilizzato per limitare la frequenza delle richieste",
-          "expiry": "1 minuto (persistente)"
-        },
-        {
-          "name": "linkedin_oauth (example)",
-          "type": "Social di terze parti",
-          "provider": "LinkedIn.com",
-          "purpose": "Impostato se il nostro sito ha un'integrazione LinkedIn, per verificare lo stato di accesso o abilitare la condivisione social. Potrebbe tracciare la vostra visita per personalizzare la pubblicità su LinkedIn.",
-          "expiry": "Varia (terze parti)"
-        },
-        {
-          "name": "YoutubeCookies (various)",
-          "type": "Media di terze parti",
-          "provider": "YouTube (google.com)",
-          "purpose": "Impostato quando un video YouTube è incorporato/riprodotto sul nostro sito, per tracciare le visualizzazioni video e le preferenze degli utenti.",
-          "expiry": "Varia (terze parti)"
+          "purpose": "Mantiene lo stato della sessione di analisi",
+          "expiry": "2 anni (persistente)"
         }
       ]
     },
@@ -842,7 +795,7 @@
       "items": [
         {
           "title": "Consenso alla prima visita",
-          "description": "Alla prima visita, vi viene data la possibilità di accettare o rifiutare diverse categorie di cookie (eccetto quelli strettamente necessari). Registriamo le vostre preferenze in un cookie (cookieConsent) affinché nelle visite successive il sito ricordi le vostre scelte."
+          "description": "Alla prima visita, vi viene data la possibilità di accettare o rifiutare diverse categorie di cookie (eccetto quelli strettamente necessari). Registriamo le vostre preferenze in un cookie (user_ga_consent) affinché nelle visite successive il sito ricordi le vostre scelte."
         },
         {
           "description": "Se desiderate modificare la vostra decisione, potete farlo in qualsiasi momento. Ecco i modi per controllare o eliminare i cookie:"
@@ -1477,7 +1430,7 @@
     }
   },
   "cookieConsent": {
-    "message": "Utilizziamo i cookie per migliorare la vostra esperienza. Continuando a visitare questo sito accettate il nostro utilizzo dei cookie.",
+    "message": "Usiamo cookie analitici per capire come viene utilizzato il sito. Vengono impostati solo se li accetti.",
     "acceptAll": "Accetta tutti",
     "rejectAll": "Rifiuta tutti",
     "managePreferences": "Gestisci preferenze",
@@ -2144,5 +2097,10 @@
         }
       ]
     }
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "description": "La pagina che cerchi non esiste o è stata spostata.",
+    "home": "Torna alla home"
   }
 }

@@ -24,9 +24,7 @@ const WorkPackagesSection: React.FC = () => {
   return (
     <ScrollRevealSection className="bg-slate-50">
       <SectionTitle>{t("title")}</SectionTitle>
-      <SectionSubtitle className="max-w-2xl">
-        {t("intro")}
-      </SectionSubtitle>
+      <SectionSubtitle className="max-w-2xl">{t("intro")}</SectionSubtitle>
       <StaggeredBlock className="mt-6 grid gap-5 md:grid-cols-3">
         {cards.map((key) => (
           <ContentCard

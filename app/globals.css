@@ -1,4 +1,4 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 /* src/DroneLandingPage.css */
 
 /* globals.css */
@@ -37,11 +37,21 @@
   box-sizing: border-box;
 }
 
-p, span, li, ul, ol, a {
+p,
+span,
+li,
+ul,
+ol,
+a {
   font-family: "Poppins", sans-serif;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: "Anton", sans-serif;
 }
 
@@ -169,11 +179,10 @@ body {
 /* The moving track */
 .partner-marquee {
   display: flex;
-  width: max-content;                /* track size = total content width */
+  width: max-content; /* track size = total content width */
   will-change: transform;
   animation: partner-marquee var(--marquee-duration, 30s) linear infinite;
 }
-
 
 /* Base marquee animation */
 .animate-partner-marquee {

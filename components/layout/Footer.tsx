@@ -1,6 +1,7 @@
 // src/components/drone/Footer.tsx
 "use client";
 
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 import React from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
@@ -126,10 +127,7 @@ const Footer: React.FC = () => {
           {t("rights", { year })}
         </motion.p>
 
-        <motion.nav
-          className="mt-6 text-center"
-          variants={blockVariants}
-        >
+        <motion.nav className="mt-6 text-center" variants={blockVariants}>
           <ul className="flex flex-wrap justify-center gap-4">
             <li>
               <Link
@@ -170,6 +168,9 @@ const Footer: React.FC = () => {
               >
                 {t("links.socialMediaDisclaimer")}
               </Link>
+            </li>
+            <li>
+              <CookieSettingsButton />
             </li>
           </ul>
         </motion.nav>

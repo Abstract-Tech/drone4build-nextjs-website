@@ -14,12 +14,7 @@ import {
 import Chip from "@/components/ui/chip";
 import Button from "@/components/ui/button";
 import Link from "@/components/ui/link";
-import {
-  Tabs,
-  TabsContent,
-  TabsList,
-  TabsTrigger,
-} from "@/components/ui/tabs";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function NewsNewsletterSection() {
   const t = useTranslations("newsPage.newsletter");
@@ -98,15 +93,9 @@ export default function NewsNewsletterSection() {
   return (
     <ScrollRevealSection className="bg-slate-50">
       <SectionTitle>{title}</SectionTitle>
-      <SectionSubtitle className="max-w-3xl">
-        {description}
-      </SectionSubtitle>
+      <SectionSubtitle className="max-w-3xl">{description}</SectionSubtitle>
 
-      <Tabs
-        value={activeTab}
-        onValueChange={setActiveTab}
-        className="mt-8"
-      >
+      <Tabs value={activeTab} onValueChange={setActiveTab} className="mt-8">
         <TabsList
           aria-label="Newsletter issues"
           className="w-full max-w-2xl justify-start gap-6 rounded-none border-x-0 border-t-0 border-b border-slate-200 bg-transparent p-0"

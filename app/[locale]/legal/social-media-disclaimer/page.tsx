@@ -1,5 +1,6 @@
 import { getMessages } from "next-intl/server";
 import { renderLinkedText } from "@/components/LinkedText";
+import { pageMetadata } from "@/lib/page-metadata";
 
 type SocialMediaDisclaimerItem = {
   title?: string;
@@ -16,6 +17,8 @@ type SocialMediaDisclaimerMessages = {
   intro: string[];
   sections: SocialMediaDisclaimerSection[];
 };
+
+export const generateMetadata = pageMetadata("socialMediaDisclaimerPage.title");
 
 export default async function SocialMediaDisclaimerPage() {
   const messages = await getMessages();

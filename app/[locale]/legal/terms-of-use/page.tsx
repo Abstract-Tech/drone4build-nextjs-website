@@ -1,5 +1,6 @@
 import { getMessages } from "next-intl/server";
 import { renderLinkedText } from "@/components/LinkedText";
+import { pageMetadata } from "@/lib/page-metadata";
 
 type TermsItem = {
   title?: string;
@@ -17,15 +18,15 @@ type TermsMessages = {
   sections: TermsSection[];
 };
 
+export const generateMetadata = pageMetadata("termsOfUsePage.title");
+
 export default async function TermsOfUsePage() {
   const messages = await getMessages();
   const terms = messages.termsOfUsePage as TermsMessages;
 
   return (
     <article className="mx-auto max-w-4xl rounded-2xl bg-white p-8 shadow-soft text-[var(--brand-blue)]">
-      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">
-        {terms.title}
-      </h1>
+      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">{terms.title}</h1>
 
       {terms.intro.map((paragraph) => (
         <p key={paragraph} className="mb-4">

@@ -12,12 +12,7 @@ import {
 
 const GetInvolvedSection: React.FC = () => {
   const t = useTranslations("getInvolved");
-  const cards = [
-    "professionals",
-    "providers",
-    "companies",
-    "policy",
-  ] as const;
+  const cards = ["professionals", "providers", "companies", "policy"] as const;
 
   return (
     <ScrollRevealSection className="bg-slate-50">

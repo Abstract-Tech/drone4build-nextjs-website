@@ -41,7 +41,7 @@ const ConnectSection: React.FC = () => {
       icon: (
         <div className="h-full w-full bg-[url('/icon-mail.svg')] bg-contain bg-center bg-no-repeat" />
       ),
-      href: "mailto:hallo@abstract-technology.de",
+      href: "mailto:hello@abstract-technology.de",
       onClick: () => trackClick("support_team"),
       variant:
         "border border-[var(--brand-orange)] bg-white text-[var(--brand-orange)] hover:bg-[var(--brand-orange)]/5",

@@ -1,6 +1,4 @@
-import {
-  HeroSection,
-} from "@/components/layout/section";
+import { HeroSection } from "@/components/layout/section";
 import Chip from "@/components/ui/chip";
 import type { PartnersPageMessages } from "./types";
 

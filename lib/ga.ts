@@ -3,7 +3,8 @@ import ReactGA from "react-ga4";
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID!;
 
 export const initGA = () => {
-  if (!GA_ID) return;
+  // the privacy policy promises to honour Do Not Track
+  if (!GA_ID || navigator.doNotTrack === "1") return;
   ReactGA.initialize(GA_ID);
 };
 

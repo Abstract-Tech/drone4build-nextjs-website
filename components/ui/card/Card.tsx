@@ -1,10 +1,6 @@
 "use client";
 
-import {
-  motion,
-  type HTMLMotionProps,
-  type Variants,
-} from "framer-motion";
+import { motion, type HTMLMotionProps, type Variants } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 const cardVariants: Variants = {

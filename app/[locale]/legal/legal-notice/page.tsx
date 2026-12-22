@@ -1,5 +1,6 @@
 import { getMessages } from "next-intl/server";
 import { renderLinkedText } from "@/components/LinkedText";
+import { pageMetadata } from "@/lib/page-metadata";
 
 type SummaryBlock = {
   title: string;
@@ -18,15 +19,15 @@ type LegalNoticeMessages = {
   sections: LegalNoticeSection[];
 };
 
+export const generateMetadata = pageMetadata("legalNoticePage.title");
+
 export default async function LegalNoticePage() {
   const messages = await getMessages();
   const notice = messages.legalNoticePage as LegalNoticeMessages;
 
   return (
     <article className="mx-auto max-w-4xl rounded-2xl bg-white p-8 shadow-soft text-[var(--brand-blue)]">
-      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">
-        {notice.title}
-      </h1>
+      <h1 className="text-3xl mb-4 text-[var(--brand-blue)]">{notice.title}</h1>
 
       {notice.summaryBlocks.map((block) => (
         <section key={block.title}>

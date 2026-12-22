@@ -1,11 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import {
-  motion,
-  type HTMLMotionProps,
-  type Variants,
-} from "framer-motion";
+import { motion, type HTMLMotionProps, type Variants } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 type ScrollRevealSectionProps = {
@@ -36,10 +32,7 @@ function ScrollRevealSection({
 
   return (
     <motion.section
-      className={cn(
-        "border-b border-slate-200 px-4 py-10 md:px-6",
-        className,
-      )}
+      className={cn("border-b border-slate-200 px-4 py-10 md:px-6", className)}
       initial="hidden"
       whileInView="visible"
       viewport={viewport}

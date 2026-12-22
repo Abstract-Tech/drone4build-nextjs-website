@@ -22,11 +22,7 @@ export default function PartnersCollaborationSection({
           {collaboration.description}
         </SectionSubtitle>
         <div className="mt-6">
-          <AppLink
-            component={Link}
-            href="/contact"
-            size="md"
-          >
+          <AppLink component={Link} href="/contact" size="md">
             {collaboration.cta}
           </AppLink>
         </div>
