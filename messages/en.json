@@ -48,32 +48,6 @@
   },
   "contact": {
     "title": "Contact Us",
-    "form": {
-      "validation": {
-        "nameRequired": "Please enter your name.",
-        "nameMin": "Please enter your name.",
-        "nameMax": "Name is too long.",
-        "emailRequired": "Please enter a valid email address.",
-        "emailInvalid": "Please enter a valid email address.",
-        "emailMax": "Email is too long.",
-        "messageRequired": "Please enter your message.",
-        "messageMin": "Please enter your message.",
-        "messageMax": "Message is too long."
-      },
-      "status": {
-        "validation": "Please fix the highlighted fields.",
-        "success": "Thank you! Your message has been sent successfully.",
-        "error": "An error occurred. Please try again later.",
-        "deliveryUnavailable": "An error occurred. Please try again later.",
-        "recaptchaFailed": "Security verification failed. Please try again."
-      },
-      "labels": {
-        "name": "Name",
-        "email": "Email",
-        "message": "Message",
-        "submit": "Send Message"
-      }
-    },
     "description": "Have questions about Drone4Build? Send us a message and our team will get back to you."
   },
   "connect": {

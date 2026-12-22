@@ -7,12 +7,16 @@ import { notFound } from "next/navigation";
 import AnalyticsProvider from "@/components/AnalyticsProvider";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
-import RecaptchaProvider from "@/components/RecaptchaProvider";
 import { routing } from "@/i18n/routing";
-import { Toaster } from "@/components/ui/sonner";
+import { ThemeProvider } from "next-themes";
+import "../globals.css";
 
 const siteUrl = "https://drone4build.eu";
 const socialImage = "/drone4build-social-card.png";
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
 
 export async function generateMetadata({
   params,
@@ -97,16 +101,24 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <NextIntlClientProvider messages={messages}>
-      <RecaptchaProvider>
-        <Suspense fallback={null}>
-          <AnalyticsProvider />
-        </Suspense>
-        <Header />
-        {children}
-        <Footer />
-        <Toaster />
-      </RecaptchaProvider>
-    </NextIntlClientProvider>
+    <html lang={locale} suppressHydrationWarning>
+      <body className="font-body antialiased">
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <NextIntlClientProvider messages={messages}>
+            <Suspense fallback={null}>
+              <AnalyticsProvider />
+            </Suspense>
+            <Header />
+            {children}
+            <Footer />
+          </NextIntlClientProvider>
+        </ThemeProvider>
+      </body>
+    </html>
   );
 }

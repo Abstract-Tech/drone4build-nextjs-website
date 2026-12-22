@@ -4,6 +4,9 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "export",
+  // GitHub Pages serves /en/ from en/index.html
+  trailingSlash: true,
   typescript: {
     ignoreBuildErrors: true,
   },

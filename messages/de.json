@@ -48,32 +48,6 @@
   },
   "contact": {
     "title": "Kontaktieren Sie uns",
-    "form": {
-      "validation": {
-        "nameRequired": "Bitte geben Sie Ihren Namen ein.",
-        "nameMin": "Bitte geben Sie Ihren Namen ein.",
-        "nameMax": "Der Name ist zu lang.",
-        "emailRequired": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
-        "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
-        "emailMax": "Die E-Mail-Adresse ist zu lang.",
-        "messageRequired": "Bitte geben Sie Ihre Nachricht ein.",
-        "messageMin": "Bitte geben Sie Ihre Nachricht ein.",
-        "messageMax": "Die Nachricht ist zu lang."
-      },
-      "status": {
-        "validation": "Bitte korrigieren Sie die markierten Felder.",
-        "success": "Vielen Dank! Ihre Nachricht wurde erfolgreich gesendet.",
-        "error": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es später erneut.",
-        "deliveryUnavailable": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es später erneut.",
-        "recaptchaFailed": "Sicherheitsüberprüfung fehlgeschlagen. Bitte versuchen Sie es erneut."
-      },
-      "labels": {
-        "name": "Name",
-        "email": "E-Mail",
-        "message": "Nachricht",
-        "submit": "Nachricht senden"
-      }
-    },
     "description": "Haben Sie Fragen zu Drone4Build? Senden Sie uns eine Nachricht und unser Team wird sich bei Ihnen melden."
   },
   "connect": {
@@ -1902,7 +1876,7 @@
           {
             "id": "wp4-a42-a43",
             "code": "A4.2 – A4.3",
-                "label": "Pilotierung & Durchführung",
+            "label": "Pilotierung & Durchführung",
             "title": "Pilot Testing & Delivery of the Drone4Build Training",
             "tags": [
               {

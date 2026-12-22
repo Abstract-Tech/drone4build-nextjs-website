@@ -49,4 +49,4 @@ If a major bump breaks the build, lint, or types, revert just that package and l
 
 ## Deployment
 
-Hosted on Vercel, connected to this GitHub repository. Pushes to `main` deploy to production; other branches/PRs get preview deployments automatically. Environment variables (see `.env.sample`) are set in the Vercel project settings.
+Static export (`out/`) hosted on GitHub Pages at <https://www.drone4build.eu>. Pushes to `main` deploy through `.github/workflows/deploy.yml`; pull requests run lint and build only (no preview deployments). The GA4 ID comes from the repository variable `NEXT_PUBLIC_GA_ID`.

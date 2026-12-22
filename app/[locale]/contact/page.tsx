@@ -1,4 +1,3 @@
-import ContactForm from "./ContactForm";
 import { getTranslations } from "next-intl/server";
 
 export default async function Page() {
@@ -15,7 +14,12 @@ export default async function Page() {
           {t("description")}
         </p>
 
-        <ContactForm />
+        <a
+          href="mailto:info@abstract-technology.de"
+          className="text-lg underline text-[var(--brand-blue)]"
+        >
+          info@abstract-technology.de
+        </a>
       </div>
     </main>
   );
