@@ -42,6 +42,7 @@ const InspireSection: React.FC = () => {
             width={500}
             height={500}
             src="/d4b_square-banner.jpg"
+            loading="eager"
             alt="Drone Illustration"
             className="h-auto w-full rounded-2xl object-contain shadow-xl/20"
           />
